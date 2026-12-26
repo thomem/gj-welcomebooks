@@ -600,7 +600,7 @@ Silence après 23 h"></textarea></label>
 <div class="scallop" aria-hidden="true" style="background-color:var(--cream)"></div>
 <section class="sand" id="obtenir" aria-labelledby="h-get" style="padding-top:64px">
   <div class="wrap">
-    <div class="text"><h2 id="h-get">Mettre votre livret en ligne</h2><p class="muted">L&#x27;aperçu reste gratuit. Pour que vos voyageurs l&#x27;aient vraiment sur leur téléphone, je m&#x27;occupe du reste.</p></div>
+    <div class="text"><h2 id="h-get">Mettre votre livret en ligne</h2><p class="muted">L&#x27;aperçu reste gratuit. Pour que vos voyageurs l&#x27;aient vraiment sur leur téléphone, je m&#x27;occupe du reste.</p><p>La différence avec le livret + version téléphone à 299 € : ici, c&#x27;est vous qui écrivez, sur un modèle, et il n&#x27;y a pas de livret papier.</p></div>
     <div class="offers">
       <article class="offer"><h3>Aperçu</h3><p class="amt">0 €</p><ul><li>Le livret complet, en direct sur cette page</li><li>Téléchargeable en photo (4 pages)</li><li>Testez les 6 styles et les 3 langues</li></ul><a class="btn btn-navy" href="#apercu" style="background:transparent;color:var(--navy);box-shadow:inset 0 0 0 1.5px var(--navy)">Aperçu</a></article>
       <article class="offer main"><h3>En ligne + QR code</h3><p class="amt">49 €<small>1re année d&#x27;hébergement incluse, puis 30 €/an</small></p><ul><li>À votre nom, sans mes coordonnées en bas des pages</li><li>Hébergé par moi, avec un lien à partager</li><li>QR code prêt à imprimer pour l&#x27;entrée</li><li>Je relis tout et corrige les fautes</li><li>Modifications par e-mail pendant un an</li></ul><button type="button" class="btn btn-gold" id="want">Recevoir mon livret en ligne</button></article>
@@ -611,7 +611,7 @@ Silence après 23 h"></textarea></label>
       <form id="ord" novalidate>
         <input type="checkbox" name="botcheck" class="sr" tabindex="-1" autocomplete="off" aria-hidden="true">
         <div class="g2"><label>Nom<input name="nom" autocomplete="name"></label><label>E-mail<input name="email" type="email" autocomplete="email"></label></div>
-        <label>Téléphone<input name="tel" type="tel" autocomplete="tel"></label>
+        <label>Téléphone (facultatif)<input name="tel" type="tel" autocomplete="tel"></label>
         <label>Un mot pour moi (facultatif)<textarea name="message" style="min-height:70px"></textarea></label>
         <label class="chk"><input type="checkbox" name="ok"><span>J&#x27;accepte que ces informations soient envoyées à GJ Welcome Books pour créer mon livret.</span></label>
         <button class="btn btn-navy" type="submit" style="align-self:flex-start">Envoyer mon livret</button>
@@ -649,7 +649,7 @@ Silence après 23 h"></textarea></label>
   <div class="wrap">
     <a class="brand" href="../">GJ <i>Welcome Books</i></a>
     <span class="langs" style="border-color:rgba(251,247,240,.25)"><a class="l" style="color:var(--on-dark-muted)" href="../creer-livret-accueil-digital/" hreflang="fr" lang="fr" aria-current="page">FR</a><a class="l" style="color:var(--on-dark-muted)" href="../en/create-digital-welcome-book/" hreflang="en" lang="en">EN</a><a class="l" style="color:var(--on-dark-muted)" href="../it/crea-welcome-book-digitale/" hreflang="it" lang="it">IT</a></span>
-    <p>Livrets d&#x27;accueil à imprimer. Gustave, 2026.</p>
+    <p>Livrets d&#x27;accueil à imprimer. Gustave, 2026. <a href="../mentions-legales/">Mentions légales</a></p>
   </div>
   <div class="palms" aria-hidden="true"><span class="palm" style="--c:var(--on-dark)"></span><span class="palm" style="--c:var(--terra)"></span><span class="palm" style="--c:var(--on-dark-muted)"></span></div>
 </footer>
@@ -658,7 +658,7 @@ Silence après 23 h"></textarea></label>
 <script src="../assets/wb-photo.js"></script>
 <script>
 (function(){
-  var T={"credit": ["Livret créé avec GJ Welcome Books", "Gustave · gustave.jeannin@gmail.com", "thomem.github.io/gj-welcomebooks"], "dl_err": "La photo n'a pas pu être créée. Réessayez, ou ouvrez la page dans Chrome ou Safari.", "dl": "Télécharger en photo", "dl_wait": "Préparation de la photo…", "dl_name": "mon-livret-d-accueil", "o_err": "Il manque votre nom, un e-mail valide, un téléphone ou la case à cocher.", "o_done": "C'est envoyé, merci ! Je vous écris sous 48 h avec le lien, le QR code et le paiement.", "o_pay": "Régler maintenant", "o_fail": "L'envoi n'a pas marché. Écrivez-moi à ", "o_subj": "Livret digital", "o_sending": "Envoi…", "o_send": "Envoyer mon livret", "p_cat": "Catégorie", "p_name": "Nom", "p_note": "Pourquoi vous l'aimez", "p_addr": "Adresse (facultatif)", "p_del": "Retirer", "saved": "Brouillon gardé sur cet appareil"}, CATS={"resto": "Restaurant", "plage": "Plage", "courses": "Courses", "voir": "À voir", "activ": "Activité", "autre": "Autre"}, EX={"name": "Casa Limone", "place": "Ortigia · Syracuse · Sicile", "intro": "Une maison blanche à deux pas de la mer. Voici tout ce qu'il faut pour en profiter.", "hosts": [{"name": "Marco", "phone": "+39 300 000 0001"}, {"name": "Giulia", "phone": "+39 300 000 0002"}], "address": "12 Via del Mare, 96100 Siracusa", "checkin": "16:00", "checkout": "10:00", "checkinSteps": "Le portail vert est au bout de la rue\nLa boîte à clés est à droite, code 2468\nL'appartement est au 1er étage", "keys": "Deux jeux de clés vous attendent sur la table de l'entrée.", "parking": "Place gratuite devant la maison, sinon parking Talete (5 min à pied).", "checkoutSteps": "Laisser les clés sur la table\nFermer les volets et la porte de la terrasse\nSortir les poubelles", "wifiName": "CasaLimone", "wifiPass": "mare2026", "places": [{"cat": "resto", "name": "Trattoria del Porto", "note": "Le poisson du jour, simple et parfait.", "addr": ""}, {"cat": "plage", "name": "Solarium Forte Vigliena", "note": "Pour nager au coucher du soleil.", "addr": ""}, {"cat": "courses", "name": "Marché d'Ortigia", "note": "Le matin, fruits, fromages et poissons.", "addr": ""}], "rules": "Pas de fête\nOn fume dehors\nSilence après 23 h", "trash": "Plastique et métal le mardi, verre au conteneur au coin de la rue, le reste chaque soir.", "emergency": "112", "doctor": "", "pharmacy": "Farmacia Centrale · +39 0931 000 000"};
+  var T={"credit": ["Livret créé avec GJ Welcome Books", "Gustave · gustave.jeannin@gmail.com", "thomem.github.io/gj-welcomebooks"], "dl_err": "La photo n'a pas pu être créée. Réessayez, ou ouvrez la page dans Chrome ou Safari.", "dl": "Télécharger en photo", "dl_wait": "Préparation de la photo…", "dl_name": "mon-livret-d-accueil", "o_err": "Il me faut votre nom, votre e‑mail et votre accord.", "o_done": "C'est envoyé, merci ! Je vous écris sous 48 h avec le lien, le QR code et le paiement.", "o_pay": "Régler maintenant", "o_fail": "L'envoi n'a pas marché. Écrivez-moi à ", "o_subj": "Livret digital", "o_sending": "Envoi…", "o_send": "Envoyer mon livret", "p_cat": "Catégorie", "p_name": "Nom", "p_note": "Pourquoi vous l'aimez", "p_addr": "Adresse (facultatif)", "p_del": "Retirer", "saved": "Brouillon gardé sur cet appareil"}, CATS={"resto": "Restaurant", "plage": "Plage", "courses": "Courses", "voir": "À voir", "activ": "Activité", "autre": "Autre"}, EX={"name": "Casa Limone", "place": "Ortigia · Syracuse · Sicile", "intro": "Une maison blanche à deux pas de la mer. Voici tout ce qu'il faut pour en profiter.", "hosts": [{"name": "Marco", "phone": "+39 300 000 0001"}, {"name": "Giulia", "phone": "+39 300 000 0002"}], "address": "12 Via del Mare, 96100 Siracusa", "checkin": "16:00", "checkout": "10:00", "checkinSteps": "Le portail vert est au bout de la rue\nLa boîte à clés est à droite, code 2468\nL'appartement est au 1er étage", "keys": "Deux jeux de clés vous attendent sur la table de l'entrée.", "parking": "Place gratuite devant la maison, sinon parking Talete (5 min à pied).", "checkoutSteps": "Laisser les clés sur la table\nFermer les volets et la porte de la terrasse\nSortir les poubelles", "wifiName": "CasaLimone", "wifiPass": "mare2026", "places": [{"cat": "resto", "name": "Trattoria del Porto", "note": "Le poisson du jour, simple et parfait.", "addr": ""}, {"cat": "plage", "name": "Solarium Forte Vigliena", "note": "Pour nager au coucher du soleil.", "addr": ""}, {"cat": "courses", "name": "Marché d'Ortigia", "note": "Le matin, fruits, fromages et poissons.", "addr": ""}], "rules": "Pas de fête\nOn fume dehors\nSilence après 23 h", "trash": "Plastique et métal le mardi, verre au conteneur au coin de la rue, le reste chaque soir.", "emergency": "112", "doctor": "", "pharmacy": "Farmacia Centrale · +39 0931 000 000"};
   var KEY='b991da2b-bfb3-48ed-84df-72043345ddb6', EMAIL='gustave.jeannin@gmail.com', PAY='', IMG='../img/', SK='gjwb-draft-fr';
   var f=document.getElementById('gen'), book=document.getElementById('book'), pl=document.getElementById('pl');
   var scr=document.getElementById('scr'), CREDIT=T.credit;
@@ -731,7 +731,7 @@ Silence après 23 h"></textarea></label>
   o.addEventListener('submit',function(ev){
     ev.preventDefault();msg.hidden=false;
     var nom=o.nom.value.trim(),mail=o.email.value.trim(),tel=o.tel.value.trim();
-    if(!nom||!/^\S+@\S+\.\S+$/.test(mail)||tel.replace(/\D/g,'').length<6||!o.ok.checked){msg.textContent=T.o_err;return}
+    if(!nom||!/^\S+@\S+\.\S+$/.test(mail)||!o.ok.checked){msg.textContent=T.o_err;return}
     if(o.botcheck.checked)return;
     var d=data(), subj=T.o_subj+' — '+(d.name||nom);
     var slug=((d.name||nom).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,40)||'livret')+'-'+Math.random().toString(36).slice(2,6);
@@ -739,7 +739,7 @@ Silence après 23 h"></textarea></label>
     if(!KEY){msg.textContent=T.o_fail+EMAIL+'.';location.href='mailto:'+EMAIL+'?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(recap(d)+'\n\n'+JSON.stringify(d));return}
     btn.disabled=true;btn.textContent=T.o_sending;
     fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
-      body:JSON.stringify({access_key:KEY,subject:subj,from_name:'GJ Welcome Books',name:nom,email:mail,telephone:tel,offre:'Livret digital en ligne + QR code (49 €)',
+      body:JSON.stringify({access_key:KEY,subject:subj,from_name:'GJ Welcome Books',name:nom,email:mail,telephone:tel||'-',offre:'Livret digital en ligne + QR code (49 €)',
         message:o.message.value,recapitulatif:recap(d),
         etape_1_creer_le_fichier:'https://github.com/'+'thomem/gj-welcomebooks'+'/new/main?filename=l/data/'+slug+'.json',etape_2_coller_ce_contenu:JSON.stringify(d,null,1),etape_3_lien_du_livret:base+'?c='+slug,etape_4_qr_code:base+'qr/?c='+slug,langue_page:document.documentElement.lang})})
     .then(function(r){return r.json()}).then(function(j){

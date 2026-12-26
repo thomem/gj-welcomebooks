@@ -92,3 +92,17 @@ details[open] summary::after{transform:rotate(180deg)}
 .nav{gap:18px}.nav a{white-space:nowrap}.nav a:not(.btn):not(.l){font-size:14.5px}
 @media (max-width:1080px){.nav a:not(.btn):not(.l){display:none}}
 @media (max-width:420px){.top .wrap{gap:8px}.brand{font-size:16px}.nav{gap:8px}.langs{padding:2px}.langs a{padding:6px 5px}.nav .btn{padding:10px 10px}}
+
+/* prix, avis, mentions légales */
+.ptable{margin-top:28px}.ptable .tbl td:nth-child(2){font-weight:700;white-space:nowrap}
+.pnote{margin-top:12px;font-size:15.5px;max-width:70ch}
+.ptable+.sub{margin-top:32px}
+.avl{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:32px}
+.avl li{border-top:6px solid var(--terra);padding-top:16px;display:grid;gap:12px;align-content:start}
+.avl b{font-size:15px}
+.exfig{margin:0!important}.exfig img{border-radius:3px;border:1px solid var(--line)}
+footer p a{margin-left:12px}
+@media (max-width:640px){.ptable .tbl{border:0;background:none}.ptable .tbl table{min-width:0}.ptable thead{display:none}
+.ptable tr{display:grid;grid-template-columns:1fr auto;border-top:1px solid var(--line);padding:12px 0;gap:2px 16px}
+.ptable .tbl td{border:0;padding:0;background:none!important}.ptable .tbl td:nth-child(3){grid-column:1/-1;color:var(--muted);font-size:14.5px}}
+@media (max-width:640px){.ptable td[data-l]::before{content:attr(data-l)}}

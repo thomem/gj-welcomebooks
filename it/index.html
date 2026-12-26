@@ -582,11 +582,12 @@ footer .palms{padding-bottom:30px}
 <section id="prix" aria-labelledby="h-pr">
   <div class="wrap">
     <h2 id="h-pr">Prezzi</h2>
-    <p class="muted" style="margin-top:12px">Pagate la creazione una sola volta, per alloggio.</p>
+    <p class="muted" style="margin-top:12px">Un prezzo per alloggio, pagato una volta. Ecco il totale secondo quello che scegliete.</p>
     <div class="prices">
       <article class="price main">
         <h3>Libretto da stampare</h3>
         <p class="amount">199 €<small>per alloggio</small></p>
+        <p class="what">Ricevete il file e lo stampate dove volete.</p>
         
         <ul><li>Testi e impaginazione su misura</li><li>Copertina e motivi disegnati per voi</li><li>Fino a 20 indirizzi</li><li>PDF pronto per la stampa, A4 o A5</li><li>Due giri di correzioni</li></ul>
         <a class="btn btn-gold" href="#contact" data-offre="0">Voglio questo libretto</a>
@@ -594,6 +595,7 @@ footer .palms{padding-bottom:30px}
       <article class="price">
         <h3>Libretto + versione smartphone</h3>
         <p class="amount">299 €<small>per alloggio</small></p>
+        <p class="what">Scrivo tutto io, avete carta e telefono.</p>
         
         <ul><li>Tutto il libretto da stampare</li><li>Versione smartphone, fino a 4 lingue</li><li>Mappa degli indirizzi</li><li>Link e QR code</li></ul>
         <a class="btn btn-navy" href="#contact" data-offre="1">Voglio entrambi</a>
@@ -606,31 +608,34 @@ footer .palms{padding-bottom:30px}
         <a class="btn btn-navy" href="#contact" data-offre="2">Parliamone</a>
       </article>
     </div>
+    <div class="ptable"><div class="tbl"><table><thead><tr><th>Cosa prendete</th><th>La creazione</th><th>Poi, ogni anno</th></tr></thead><tbody><tr><td>Libretto in PDF, lo stampate voi</td><td>199 €</td><td data-l="Poi, ogni anno: ">0 €, o 30 € se volete un aggiornamento</td></tr><tr><td>Libretto in PDF + una copia stampata e spedita</td><td>229 €</td><td data-l="Poi, ogni anno: ">0 €, o 30 € se volete un aggiornamento</td></tr><tr><td>Libretto in PDF + versione smartphone</td><td>299 €</td><td data-l="Poi, ogni anno: ">30 €</td></tr><tr><td>Libretto in PDF + versione smartphone + una copia stampata e spedita</td><td>329 €</td><td data-l="Poi, ogni anno: ">30 €</td></tr><tr><td>Libretto digitale che compilate da soli, senza carta</td><td>49 €</td><td data-l="Poi, ogni anno: ">30 €</td></tr></tbody></table></div><p class="pnote">I 30 € all&#x27;anno tengono online la versione smartphone e comprendono un aggiornamento. Il primo anno è compreso nella creazione.</p><p class="pnote">Se smettete, il PDF resta vostro. Il link e il QR code smettono di funzionare.</p></div>
     <div class="sub pp">
       <div><h3>Lo stampo e ve lo spedisco</h3></div>
-      <p class="sub-p">Stampo il libretto su carta spessa, con copertina plastificata e rilegatura robusta. Parte con pacco tracciato.</p>
+      <p class="sub-p">Una copia su carta spessa, con copertina plastificata e rilegatura robusta, con pacco tracciato. In Francia e in Europa; altrove, chiedetemi il prezzo della spedizione.</p>
       <p class="sub-a">+30 €<small>stampa e spedizione tracciata</small></p>
     </div>
-    <div class="sub">
-      <div><h3>L&#x27;aggiornamento annuale</h3></div>
-      <p class="sub-p">Una volta all&#x27;anno rivediamo insieme indirizzi, orari e codici. Rifaccio il PDF e ospito la versione smartphone.</p>
-      <p class="sub-a">30 €<small>all&#x27;anno</small></p>
-    </div>
     <div class="sub pp" style="background:var(--navy);border-color:var(--navy);color:var(--on-dark)">
-      <div><h3 style="color:var(--on-dark)">Fare da soli il libretto digitale</h3></div>
-      <p class="sub-p" style="color:var(--on-dark-muted)">Inserite i dati dell&#x27;alloggio e vedete il libretto comporsi accanto. L&#x27;anteprima è gratuita.</p>
+      <div><h3 style="color:var(--on-dark)">Il libretto digitale a 49 €</h3></div>
+      <p class="sub-p" style="color:var(--on-dark-muted)">La differenza con l&#x27;offerta a 299 €: qui scrivete voi, su un modello, e non c&#x27;è il libretto di carta. A 299 € scrivo i testi, disegno i motivi e avete le due versioni.</p>
       <p class="sub-a"><a class="btn btn-gold" href="../it/crea-welcome-book-digitale/">Provare</a></p>
     </div>
-    <p class="small">Lingue aggiuntive su richiesta. Consegna tracciata in Francia e in Europa; per il resto del mondo, chiedetemi.</p>
+    <p class="small">Il libretto è scritto in una lingua. Una lingua in più si fa su preventivo.</p>
   </div>
 </section>
 
+<section id="avis" class="avis" aria-labelledby="h-av" data-src="../assets/avis.json" hidden>
+  <div class="wrap">
+    <h2 id="h-av">Recensioni</h2>
+    <ul class="avl"></ul>
+    <p class="small">Ogni recensione viene da un cliente di cui ho fatto il libretto, pubblicata con il suo consenso.</p>
+  </div>
+</section>
 <div class="scallop" aria-hidden="true" style="background-color:var(--cream)"></div>
 <div class="sand"><section class="homeblog" id="conseils" aria-labelledby="h-blog">
   <div class="wrap">
     <div class="head"><div class="text"><h2 id="h-blog">Consigli per gli host</h2></div>
     <a class="btn btn-navy" href="../it/blog/">Tutti i consigli</a></div>
-    <ul class="cards"><li><a class="card" href="../it/blog/cosa-inserire-nel-welcome-book/"><div class="paper"><img src="../img/livret-sommaire.webp" width="1400" height="990" alt="" loading=lazy></div><b>Cosa inserire nel welcome book</b></a></li><li><a class="card" href="../it/blog/checklist-prima-arrivo-ospiti/"><div class="paper"><img src="../img/v-checklist-it.webp" width="1400" height="990" alt="" loading=lazy></div><b>La checklist prima dell&#x27;arrivo degli ospiti</b></a></li><li><a class="card" href="../it/blog/welcome-book-cartaceo-o-digitale/"><div class="paper"><img src="../img/livret-couverture.webp" width="1400" height="990" alt="" loading=lazy></div><b>Welcome book cartaceo o digitale?</b></a></li><li><a class="card" href="../it/blog/welcome-book-villa-con-piscina/"><div class="paper"><img src="../img/v-piscine-it.webp" width="1400" height="990" alt="" loading=lazy></div><b>Il welcome book di una villa con piscina</b></a></li><li><a class="card" href="../it/blog/welcome-book-property-manager-piu-alloggi/"><div class="paper"><img src="../img/v-conciergerie-it.webp" width="1400" height="990" alt="" loading=lazy></div><b>Welcome book per property manager</b></a></li><li><a class="card" href="../it/blog/consigliare-indirizzi-agli-ospiti/"><div class="paper"><img src="../img/livret-ortigia.webp" width="1400" height="990" alt="" loading=lazy></div><b>Consigliare gli indirizzi agli ospiti</b></a></li></ul>
+    <ul class="cards"><li><a class="card" href="../it/blog/cosa-inserire-nel-welcome-book/"><div class="paper"><img src="../img/livret-sommaire.webp" width="1400" height="990" alt="" loading=lazy></div><b>Cosa inserire nel welcome book</b></a></li><li><a class="card" href="../it/blog/consigliare-indirizzi-agli-ospiti/"><div class="paper"><img src="../img/livret-ortigia.webp" width="1400" height="990" alt="" loading=lazy></div><b>Consigliare gli indirizzi agli ospiti</b></a></li><li><a class="card" href="../it/blog/spiegare-raccolta-differenziata-ospiti/"><div class="paper"><img src="../img/livret-tri-dechets.webp" width="1400" height="990" alt="" loading=lazy></div><b>Spiegare la differenziata agli ospiti</b></a></li><li><a class="card" href="../it/blog/welcome-book-cartaceo-o-digitale/"><div class="paper"><img src="../img/livret-couverture.webp" width="1400" height="990" alt="" loading=lazy></div><b>Welcome book cartaceo o digitale?</b></a></li><li><a class="card" href="../it/blog/welcome-book-casa-vacanza-sicilia/"><div class="paper"><img src="../img/livret-noto.webp" width="1400" height="990" alt="" loading=lazy></div><b>Un welcome book per una casa in Sicilia</b></a></li><li><a class="card" href="../it/blog/welcome-book-property-manager-piu-alloggi/"><div class="paper"><img src="../img/v-conciergerie-it.webp" width="1400" height="990" alt="" loading=lazy></div><b>Welcome book per property manager</b></a></li></ul>
   </div>
 </section></div>
 <section id="questions" aria-labelledby="h-q">
@@ -654,7 +659,7 @@ footer .palms{padding-bottom:30px}
         <label for="f-mail">La vostra e‑mail<input id="f-mail" name="email" type="email" autocomplete="email"></label>
       </div>
       <div class="row">
-        <label for="f-tel">Il vostro telefono<input id="f-tel" name="tel" type="tel" autocomplete="tel" placeholder="+39 333 123 4567"></label>
+        <label for="f-tel">Il vostro telefono (facoltativo)<input id="f-tel" name="tel" type="tel" autocomplete="tel" placeholder="+39 333 123 4567"></label>
         <label for="f-lieu">Dove si trova la casa<input id="f-lieu" name="lieu" placeholder="Es. Siracusa, Lecce, Taormina"></label>
       </div>
       <div class="row">
@@ -676,14 +681,14 @@ footer .palms{padding-bottom:30px}
   <div class="wrap">
     <a class="brand" href="#top">GJ <i>Welcome Books</i></a>
     <span class="langs" style="border-color:rgba(251,247,240,.25)"><a class="l" style="color:var(--on-dark-muted)" href="../" hreflang="fr" lang="fr" title="Français">FR</a><a class="l" style="color:var(--on-dark-muted)" href="../en/" hreflang="en" lang="en" title="English">EN</a><a class="l" style="color:var(--on-dark-muted)" href="../it/" hreflang="it" lang="it" aria-current="page" title="Italiano">IT</a></span>
-    <p>Welcome book da stampare. Gustave, 2026.</p>
+    <p>Welcome book da stampare. Gustave, 2026. <a href="../it/note-legali/">Note legali</a></p>
   </div>
   <div class="palms" aria-hidden="true"><span class="palm" style="--c:var(--on-dark)"></span><span class="palm" style="--c:var(--terra)"></span><span class="palm" style="--c:var(--on-dark-muted)"></span></div>
 </footer>
 
 <script>
 (function(){
-  var T={"copy": "Copia", "copied": "Copiato", "selected": "Selezionato", "f_err": "Mi servono nome, e‑mail e telefono per rispondervi.", "f_ok": "Si apre la vostra posta con il messaggio pronto. Se non si apre nulla, scrivetemi a ", "f_subj": "Welcome book", "f_sending": "Invio in corso…", "f_done": "Grazie, il vostro messaggio è arrivato. Vi rispondo presto.", "f_fail": "L'invio non è riuscito. Scrivetemi direttamente a "}, email='gustave.jeannin@gmail.com';
+  var T={"copy": "Copia", "copied": "Copiato", "selected": "Selezionato", "f_err": "Mi servono il nome e l'e‑mail per rispondervi.", "f_ok": "Si apre la vostra posta con il messaggio pronto. Se non si apre nulla, scrivetemi a ", "f_subj": "Welcome book", "f_sending": "Invio in corso…", "f_done": "Grazie, il vostro messaggio è arrivato. Vi rispondo presto.", "f_fail": "L'invio non è riuscito. Scrivetemi direttamente a "}, email='gustave.jeannin@gmail.com';
   var copy=document.getElementById('copy');
   copy.addEventListener('click',function(){
     var sel=function(){var r=document.createRange();r.selectNodeContents(document.getElementById('email'));var s=getSelection();s.removeAllRanges();s.addRange(r);copy.textContent=T.selected};
@@ -704,18 +709,19 @@ footer .palms{padding-bottom:30px}
     ev.preventDefault();
     var nom=f.nom.value.trim(),mail=f.email.value.trim(),tel=f.tel.value.trim(),imp=f.impression.checked?'OUI (+30 €)':'non';
     ok.hidden=false;
-    if(!nom||!/^\S+@\S+\.\S+$/.test(mail)||tel.replace(/\D/g,'').length<6){ok.textContent=T.f_err;return}
+    if(!nom||!/^\S+@\S+\.\S+$/.test(mail)){ok.textContent=T.f_err;return}
     if(f.botcheck.checked)return;
     var stv=sty.options[sty.selectedIndex].text;
-    var body=nom+'\n'+mail+'\n'+tel+'\n'+f.lieu.value+'\n'+sel.value+' / '+stv+' / impression : '+imp+'\n\n'+f.message.value;
+    var body=nom+'\n'+mail+'\n'+(tel||'-')+'\n'+f.lieu.value+'\n'+sel.value+' / '+stv+' / impression : '+imp+'\n\n'+f.message.value;
     if(!KEY){ok.textContent=T.f_ok+email+'.';location.href='mailto:'+email+'?subject='+encodeURIComponent(T.f_subj+' — '+nom)+'&body='+encodeURIComponent(body);return}
     btn.disabled=true;ok.textContent=T.f_sending;
     fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
-      body:JSON.stringify({access_key:KEY,subject:T.f_subj+' — '+nom,from_name:'GJ Welcome Books',name:nom,email:mail,telephone:tel,logement:f.lieu.value,offre:sel.value,style:stv,impression_envoi:imp,message:f.message.value,langue:document.documentElement.lang})})
+      body:JSON.stringify({access_key:KEY,subject:T.f_subj+' — '+nom,from_name:'GJ Welcome Books',name:nom,email:mail,telephone:tel||'-',logement:f.lieu.value,offre:sel.value,style:stv,impression_envoi:imp,message:f.message.value,langue:document.documentElement.lang})})
     .then(function(r){return r.json()}).then(function(j){if(j.success){ok.textContent=T.f_done;f.reset()}else throw 0})
     .catch(function(){ok.textContent=T.f_fail+email+'.'}).finally(function(){btn.disabled=false});
   });
 })();
 </script>
+<script src="../assets/avis.js" defer></script>
 </body>
 </html>
