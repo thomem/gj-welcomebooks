@@ -27,10 +27,8 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Welcome book stampato: copertina e indice, accanto alla versione smartphone">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23173A5E'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' text-anchor='middle' fill='%23E2A62A' font-style='italic'%3EGJ%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Karla:wght@400;500;700&display=swap">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23CB8258'/%3E%3Cpath d='M32 6A26 26 0 0 0 32 58ZM32 6H58A26 26 0 0 1 32 32Z' fill='%23173A5E'/%3E%3C/svg%3E">
+<link rel="preload" as="font" type="font/woff2" href="../assets/fonts/caprasimo.woff2" crossorigin>
 <link rel="preload" as="image" href="../img/livret-couverture.webp" fetchpriority="high">
 <script type="application/ld+json">
 {
@@ -471,6 +469,7 @@ footer .palms{padding-bottom:30px}
 .related h2{margin-bottom:28px}
 .homeblog .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:32px}
 </style>
+<link rel="stylesheet" href="../assets/site.css">
 </head>
 <body>
 <header class="top">
@@ -494,19 +493,19 @@ footer .palms{padding-bottom:30px}
 
 <section class="hero" style="padding-block:0" aria-labelledby="h1">
   <div class="wrap">
-    <div>
-      <h1 id="h1">Un welcome book <span>da stampare</span>, fatto per la vostra casa</h1>
-      <p class="lead">Disegno e scrivo libretti di benvenuto per case vacanza. Un vero libretto di carta, sul tavolo dell&#x27;ingresso, che i vostri ospiti sfogliano appena arrivano. Con un QR code in copertina per aprire la versione smartphone.</p>
+    <div class="say">
+      <h1 id="h1">Un welcome book da stampare per la vostra casa vacanza</h1>
+      <p class="lead">Scrivo i testi, disegno la copertina e vi mando un PDF pronto per la stampa. 199 € per alloggio.</p>
       <div class="ctas">
-        <a class="btn btn-gold" href="#contact">Parlatemi della vostra casa</a>
-        <a class="btn btn-ghost" href="#livret">Sfogliate un esempio</a>
+        <a class="btn btn-gold" href="#contact">Chiedere un libretto</a>
+        <a class="btn btn-ghost" href="#livret">Vedere l&#x27;esempio</a>
       </div>
     </div>
-    <div class="stage" role="img" aria-label="Welcome book stampato: copertina e indice, accanto alla versione smartphone">
+    <div class="show"><div class="stage" role="img" aria-label="Welcome book stampato: copertina e indice, accanto alla versione smartphone">
       <div class="pg back"><img src="../img/livret-sommaire.webp" width="1400" height="990" alt=""></div>
       <div class="pg front"><img src="../img/livret-couverture.webp" width="1400" height="990" alt="" fetchpriority="high"></div>
       <div class="phone"><div class="scr"><img src="../img/ecran-accueil.webp" width="780" height="1688" alt=""></div></div>
-    </div>
+    </div></div>
   </div>
 </section>
 <div class="zig" aria-hidden="true"></div>
@@ -514,13 +513,10 @@ footer .palms{padding-bottom:30px}
 <section class="story" aria-labelledby="h-story">
   <div class="wrap split">
     <div class="text">
-      <h2 id="h-story">Come è nato</h2>
-      <p>Mi chiamo Gustave. Tutto è iniziato con una casa vacanza in Sicilia di cui mi occupo: il suo libretto di benvenuto andava rifatto, così l&#x27;ho ripreso da zero, dai testi alle illustrazioni.</p><p>Da allora ne faccio per altre case. Potete sfogliare quel libretto qui sotto.</p>
-      <p class="sig">Gustave</p>
+      <h2 id="h-story">Mi chiamo Gustave</h2>
+      <p>Mi occupo di una casa vacanza in Sicilia. Il suo libretto di benvenuto era da rifare, così ho ripreso i testi, i disegni e l&#x27;impaginazione.</p><p>Risponde a quello che cerco quando arrivo in un posto: il codice Wi‑Fi, il giorno della spazzatura, la spiaggia dove andare quando c&#x27;è vento.</p><p>Adesso faccio lo stesso per altre case.</p>
     </div>
-    <div class="note">
-      <p>Cerco di fare il libretto che vorrei trovare arrivando in un posto nuovo: il codice Wi‑Fi senza doverlo chiedere, il giorno giusto per la differenziata, e la spiaggia dove andare quando si alza il vento.</p>
-    </div>
+    <img class="leo" src="../img/leopard.webp" width="597" height="480" loading="lazy" alt="">
   </div>
 </section>
 
@@ -529,31 +525,30 @@ footer .palms{padding-bottom:30px}
   <div class="wrap">
     <div class="gal-head">
       <div class="text">
-        <h2 id="h-gal">Il libretto stampato, pagina per pagina</h2>
-        <p class="muted">Un vero libretto di 39 pagine A4 orizzontali, scritto in inglese per i suoi ospiti. Per l&#x27;esempio la casa si chiama Casa Corallo e i contatti degli host sono sfocati.</p>
+        <h2 id="h-gal">Il libretto, pagina per pagina</h2>
+        <p class="muted">39 pagine A4 orizzontali, scritte in inglese. Ho cambiato il nome della casa e sfocato i contatti.</p>
       </div>
       <div class="gal-nav"><button type="button" id="prev" aria-label="←"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" id="next" aria-label="→"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
     </div>
-    <div class="strip" id="strip" tabindex="0"><figure><div class="paper"><img src="../img/livret-couverture.webp" width="1400" height="990" loading="lazy" alt="Pagina di un welcome book stampato : La copertina, con il QR code verso la versione smartphone"></div><figcaption><b>01</b><span>La copertina, con il QR code verso la versione smartphone</span></figcaption></figure><figure><div class="paper"><img src="../img/livret-sommaire.webp" width="1400" height="990" loading="lazy" alt="Pagina di un welcome book stampato : L&#x27;indice in dieci capitoli"></div><figcaption><b>02</b><span>L&#x27;indice in dieci capitoli</span></figcaption></figure><figure><div class="paper"><img src="../img/livret-que-faire.webp" width="1400" height="990" loading="lazy" alt="Pagina di un welcome book stampato : L&#x27;apertura di un capitolo"></div><figcaption><b>03</b><span>L&#x27;apertura di un capitolo</span></figcaption></figure><figure><div class="paper"><img src="../img/livret-ortigia.webp" width="1400" height="990" loading="lazy" alt="Pagina di un welcome book stampato : Le visite, luogo per luogo"></div><figcaption><b>04</b><span>Le visite, luogo per luogo</span></figcaption></figure><figure><div class="paper"><img src="../img/livret-noto.webp" width="1400" height="990" loading="lazy" alt="Pagina di un welcome book stampato : Noto e i suoi indirizzi"></div><figcaption><b>05</b><span>Noto e i suoi indirizzi</span></figcaption></figure><figure><div class="paper"><img src="../img/livret-nature.webp" width="1400" height="990" loading="lazy" alt="Pagina di un welcome book stampato : Natura &amp; sport"></div><figcaption><b>06</b><span>Natura &amp; sport</span></figcaption></figure><figure><div class="paper"><img src="../img/livret-sports-nautiques.webp" width="1400" height="990" loading="lazy" alt="Pagina di un welcome book stampato : Gli sport acquatici"></div><figcaption><b>07</b><span>Gli sport acquatici</span></figcaption></figure><figure><div class="paper"><img src="../img/livret-tri-dechets.webp" width="1400" height="990" loading="lazy" alt="Pagina di un welcome book stampato : La raccolta differenziata, finalmente chiara"></div><figcaption><b>08</b><span>La raccolta differenziata, finalmente chiara</span></figcaption></figure><figure><div class="paper"><img src="../img/livret-dernier-mot.webp" width="1400" height="990" loading="lazy" alt="Pagina di un welcome book stampato : L&#x27;ultima parola degli host"></div><figcaption><b>09</b><span>L&#x27;ultima parola degli host</span></figcaption></figure></div>
-    <p class="gal-foot">Vi consegno un PDF in alta definizione pronto per la tipografia, in A4 o A5, nella lingua dei vostri ospiti. Lo stampate dove volete, oppure lo stampo io e ve lo spedisco tracciato per 30 € in più.</p>
+    <div class="strip" id="strip" tabindex="0"><figure><div class="paper"><img src="../img/livret-couverture.webp" width="1400" height="990" loading="lazy" alt="Pagina di un welcome book stampato : La copertina, con il QR code verso la versione smartphone"></div><figcaption>La copertina</figcaption></figure><figure><div class="paper"><img src="../img/livret-sommaire.webp" width="1400" height="990" loading="lazy" alt="Pagina di un welcome book stampato : L&#x27;indice in dieci capitoli"></div><figcaption>L&#x27;indice</figcaption></figure><figure><div class="paper"><img src="../img/livret-que-faire.webp" width="1400" height="990" loading="lazy" alt="Pagina di un welcome book stampato : L&#x27;apertura di un capitolo"></div><figcaption>L&#x27;apertura di un capitolo</figcaption></figure><figure><div class="paper"><img src="../img/livret-ortigia.webp" width="1400" height="990" loading="lazy" alt="Pagina di un welcome book stampato : Le visite, luogo per luogo"></div><figcaption>Ortigia</figcaption></figure><figure><div class="paper"><img src="../img/livret-noto.webp" width="1400" height="990" loading="lazy" alt="Pagina di un welcome book stampato : Noto e i suoi indirizzi"></div><figcaption>Noto</figcaption></figure><figure><div class="paper"><img src="../img/livret-nature.webp" width="1400" height="990" loading="lazy" alt="Pagina di un welcome book stampato : Natura &amp; sport"></div><figcaption>Natura e sport</figcaption></figure><figure><div class="paper"><img src="../img/livret-sports-nautiques.webp" width="1400" height="990" loading="lazy" alt="Pagina di un welcome book stampato : Gli sport acquatici"></div><figcaption>Gli sport acquatici</figcaption></figure><figure><div class="paper"><img src="../img/livret-tri-dechets.webp" width="1400" height="990" loading="lazy" alt="Pagina di un welcome book stampato : La raccolta differenziata, finalmente chiara"></div><figcaption>La raccolta differenziata</figcaption></figure><figure><div class="paper"><img src="../img/livret-dernier-mot.webp" width="1400" height="990" loading="lazy" alt="Pagina di un welcome book stampato : L&#x27;ultima parola degli host"></div><figcaption>L&#x27;ultima pagina</figcaption></figure></div>
+    <p class="gal-foot">Il vostro può essere in A4 o in A5, nella lingua dei vostri ospiti.</p>
   </div>
 </section>
 <div class="zig on-sand" aria-hidden="true"></div>
 
 <section id="styles" aria-labelledby="h-st">
   <div class="wrap">
-    <div class="text"><h2 id="h-st">Scegliete lo stile del vostro libretto</h2><p class="muted">Questi sei stili sono esempi, per darvi qualche idea. Ogni libretto è creato su misura, secondo i vostri gusti e la vostra casa: colori, motivi, emblema, caratteri. Possiamo partire da uno di questi o immaginare uno stile del tutto nuovo.</p></div>
-    <ul class="stgrid"><li class="stc"><div class="stimg"><img src="../img/style-sicile-fan.webp" width="1400" height="1000" loading="lazy" alt="Copertina e indice dello stile Sicilia"></div><div class="stx"><div class="sw"><span style="background:#173A5E"></span><span style="background:#C46F48"></span><span style="background:#E2A62A"></span><span style="background:#FBF7F0"></span></div><h3>Sicilia</h3><p class="stsub">Lo stile del libretto mostrato sopra</p><p>Maioliche blu e cotto, palme, il leopardo. Per le case del Sud affacciate sul mare.</p><a class="stbtn" href="#contact" data-style="sicile">Scegli questo stile →</a></div></li><li class="stc"><div class="stimg"><img src="../img/style-provence-fan.webp" width="1400" height="1000" loading="lazy" alt="Copertina e indice dello stile Provenza"></div><div class="stx"><div class="sw"><span style="background:#4A3C6B"></span><span style="background:#8C7BB5"></span><span style="background:#D9A441"></span><span style="background:#C2643C"></span></div><h3>Provenza</h3><p class="stsub">Mas des Lavandes · Luberon</p><p>Piastrelle esagonali ocra e lavanda, rametti di lavanda. Per masserie, bastide e case di paese.</p><a class="stbtn" href="#contact" data-style="provence">Scegli questo stile →</a></div></li><li class="stc"><div class="stimg"><img src="../img/style-lisbonne-fan.webp" width="1400" height="1000" loading="lazy" alt="Copertina e indice dello stile Lisbona"></div><div class="stx"><div class="sw"><span style="background:#16306B"></span><span style="background:#1E4FA0"></span><span style="background:#E7B33C"></span><span style="background:#F4F1E8"></span></div><h3>Lisbona</h3><p class="stsub">Casa do Azulejo · Alfama</p><p>Azulejos blu cobalto su fondo bianco, tocchi di giallo, una rondine. Per appartamenti in città e case al mare.</p><a class="stbtn" href="#contact" data-style="lisbonne">Scegli questo stile →</a></div></li><li class="stc"><div class="stimg"><img src="../img/style-amalfi-fan.webp" width="1400" height="1000" loading="lazy" alt="Copertina e indice dello stile Amalfi"></div><div class="stx"><div class="sw"><span style="background:#13606A"></span><span style="background:#1C9AA1"></span><span style="background:#F2C230"></span><span style="background:#4F8A3C"></span></div><h3>Amalfi</h3><p class="stsub">Villa Limonaia · Ravello</p><p>Maioliche ai limoni, turchese e giallo sole. Per ville, terrazze e giardini mediterranei.</p><a class="stbtn" href="#contact" data-style="amalfi">Scegli questo stile →</a></div></li><li class="stc"><div class="stimg"><img src="../img/style-cyclades-fan.webp" width="1400" height="1000" loading="lazy" alt="Copertina e indice dello stile Cicladi"></div><div class="stx"><div class="sw"><span style="background:#163F78"></span><span style="background:#1F5EA8"></span><span style="background:#C93A7E"></span><span style="background:#F6F4EF"></span></div><h3>Cicladi</h3><p class="stsub">Spiti Galazio · Santorini</p><p>Calce bianca, blu egeo e buganvillea, una cappella con la cupola. Per case bianche e isole.</p><a class="stbtn" href="#contact" data-style="cyclades">Scegli questo stile →</a></div></li><li class="stc"><div class="stimg"><img src="../img/style-marrakech-fan.webp" width="1400" height="1000" loading="lazy" alt="Copertina e indice dello stile Marrakech"></div><div class="stx"><div class="sw"><span style="background:#173E37"></span><span style="background:#11705F"></span><span style="background:#E3A13A"></span><span style="background:#B4533A"></span></div><h3>Marrakech</h3><p class="stsub">Riad Yasmine · Medina</p><p>Zellige a stelle verde smeraldo e zafferano, una lanterna dorata. Per riad, guesthouse e ville con patio.</p><a class="stbtn" href="#contact" data-style="marrakech">Scegli questo stile →</a></div></li></ul>
-    <p class="small" style="margin-top:20px">Esempi di stile. Il vostro libretto sarà disegnato su misura, a partire dalla vostra casa e dai vostri gusti.</p>
+    <div class="text"><h2 id="h-st">Sei esempi di stile</h2><p class="muted">Partiamo da uno di questi, oppure ne inventiamo un altro con i colori e i motivi della vostra casa.</p></div>
+    <ul class="stgrid"><li class="stc"><div class="stimg"><img src="../img/style-sicile-fan.webp" width="1400" height="1000" loading="lazy" alt="Copertina e indice dello stile Sicilia"></div><div class="tile" style="background-image:url(../img/wb/tile-sicile.webp)"></div><div class="stx"><h3>Sicilia</h3><p>Piastrelle blu e cotto, palme, un leopardo.</p><a class="stbtn" href="#contact" data-style="sicile">Scegliere questo stile</a></div></li><li class="stc"><div class="stimg"><img src="../img/style-provence-fan.webp" width="1400" height="1000" loading="lazy" alt="Copertina e indice dello stile Provenza"></div><div class="tile" style="background-image:url(../img/wb/tile-provence.webp)"></div><div class="stx"><h3>Provenza</h3><p>Cotto ocra e lavanda, rametti di lavanda.</p><a class="stbtn" href="#contact" data-style="provence">Scegliere questo stile</a></div></li><li class="stc"><div class="stimg"><img src="../img/style-lisbonne-fan.webp" width="1400" height="1000" loading="lazy" alt="Copertina e indice dello stile Lisbona"></div><div class="tile" style="background-image:url(../img/wb/tile-lisbonne.webp)"></div><div class="stx"><h3>Lisbona</h3><p>Azulejos blu cobalto, un po&#x27; di giallo, una rondine.</p><a class="stbtn" href="#contact" data-style="lisbonne">Scegliere questo stile</a></div></li><li class="stc"><div class="stimg"><img src="../img/style-amalfi-fan.webp" width="1400" height="1000" loading="lazy" alt="Copertina e indice dello stile Amalfi"></div><div class="tile" style="background-image:url(../img/wb/tile-amalfi.webp)"></div><div class="stx"><h3>Amalfi</h3><p>Maioliche con i limoni, turchese e giallo.</p><a class="stbtn" href="#contact" data-style="amalfi">Scegliere questo stile</a></div></li><li class="stc"><div class="stimg"><img src="../img/style-cyclades-fan.webp" width="1400" height="1000" loading="lazy" alt="Copertina e indice dello stile Cicladi"></div><div class="tile" style="background-image:url(../img/wb/tile-cyclades.webp)"></div><div class="stx"><h3>Cicladi</h3><p>Calce bianca, blu, buganvillea, una piccola cappella.</p><a class="stbtn" href="#contact" data-style="cyclades">Scegliere questo stile</a></div></li><li class="stc"><div class="stimg"><img src="../img/style-marrakech-fan.webp" width="1400" height="1000" loading="lazy" alt="Copertina e indice dello stile Marrakech"></div><div class="tile" style="background-image:url(../img/wb/tile-marrakech.webp)"></div><div class="stx"><h3>Marrakech</h3><p>Zellige verde e zafferano, una lanterna.</p><a class="stbtn" href="#contact" data-style="marrakech">Scegliere questo stile</a></div></li></ul>
   </div>
 </section>
 <div class="zig" aria-hidden="true"></div>
 
 <section class="dark" aria-labelledby="h-in">
   <div class="wrap">
-    <h2 id="h-in">Cosa c&#x27;è dentro</h2>
-    <p class="muted" style="margin-top:14px;max-width:58ch">I dieci capitoli del libretto mostrato qui. Il vostro segue lo stesso principio, adattato alla vostra casa e alla vostra zona.</p>
-    <ol class="toc"><li><span class="n">01</span><div><b>Informazioni generali</b><small>Indirizzo · Wi‑Fi · Emergenze · Ospedale · Farmacia · Benzina</small></div></li><li><span class="n">02</span><div><b>Regole del condominio</b><small>Condominio · Cancello · Parcheggio · Giardino · Accesso al mare</small></div></li><li><span class="n">03</span><div><b>Cosa fare</b><small>Farniente · Snorkeling · Spiagge selvagge · Lidi</small></div></li><li><span class="n">04</span><div><b>Visite</b><small>Ortigia · Siracusa · Catania · Noto · Modica · Palazzolo · Casale</small></div></li><li><span class="n">05</span><div><b>Natura &amp; sport</b><small>Etna · Ispica · Bici · Immersioni · Moto d&#x27;acqua · Kite · Barche · SUP</small></div></li><li><span class="n">06</span><div><b>Vivere la casa</b><small>Regolamento · Differenziata · Finestre · Elettrodomestici · Barbecue</small></div></li><li><span class="n">07</span><div><b>Uscire</b><small>Bar · Ristoranti vicino a casa · Più lontano</small></div></li><li><span class="n">08</span><div><b>Fare la spesa</b><small>Supermercati · Gelato · Colazione · Mercati · Macellerie · Pesce · Vino</small></div></li><li><span class="n">09</span><div><b>Trasporti</b><small>Autobus · Treno · Taxi · NCC · Autista di fiducia</small></div></li><li><span class="n">10</span><div><b>L&#x27;ultima parola</b><small>Il messaggio degli host</small></div></li></ol>
+    <h2 id="h-in">L&#x27;indice</h2>
+    <p class="muted" style="margin-top:14px;max-width:58ch">I dieci capitoli dell&#x27;esempio. Teniamo quelli che servono a casa vostra.</p>
+    <ol class="toc"><li><div><b>Informazioni generali</b><small>Indirizzo, Wi‑Fi, Emergenze, Ospedale, Farmacia, Benzina</small></div></li><li><div><b>Regole del condominio</b><small>Condominio, Cancello, Parcheggio, Giardino, Accesso al mare</small></div></li><li><div><b>Cosa fare</b><small>Farniente, Snorkeling, Spiagge selvagge, Lidi</small></div></li><li><div><b>Visite</b><small>Ortigia, Siracusa, Catania, Noto, Modica, Palazzolo, Casale</small></div></li><li><div><b>Natura &amp; sport</b><small>Etna, Ispica, Bici, Immersioni, Moto d&#x27;acqua, Kite, Barche, SUP</small></div></li><li><div><b>Vivere la casa</b><small>Regolamento, Differenziata, Finestre, Elettrodomestici, Barbecue</small></div></li><li><div><b>Uscire</b><small>Bar, Ristoranti vicino a casa, Più lontano</small></div></li><li><div><b>Fare la spesa</b><small>Supermercati, Gelato, Colazione, Mercati, Macellerie, Pesce, Vino</small></div></li><li><div><b>Trasporti</b><small>Autobus, Treno, Taxi, NCC, Autista di fiducia</small></div></li><li><div><b>L&#x27;ultima parola</b><small>Il messaggio degli host</small></div></li></ol>
   </div>
 </section>
 <div class="zig" aria-hidden="true"></div>
@@ -562,10 +557,10 @@ footer .palms{padding-bottom:30px}
   <div class="wrap">
     <div class="online">
       <div class="text">
-        <h2 id="h-on">Su richiesta: la versione smartphone</h2>
-        <p>Lo stesso libretto sul telefono dei vostri ospiti. Un link da inserire nel messaggio Airbnb, e il QR code stampato in copertina.</p>
-        <ul><li><span class="palm" aria-hidden="true"></span><span>L&#x27;ospite sceglie la lingua: italiano, inglese, francese, tedesco, spagnolo, arabo, cinese, ebraico.</span></li><li><span class="palm" aria-hidden="true"></span><span>I vostri indirizzi su una mappa, con il percorso da casa.</span></li><li><span class="palm" aria-hidden="true"></span><span>Il Wi‑Fi e il vostro numero a portata di dito.</span></li></ul>
-        <p><a class="btn btn-navy" href="https://thomem.github.io/prototype/index.html" target="_blank" rel="noopener">Provate la demo sul telefono</a></p>
+        <h2 id="h-on">La versione smartphone, su richiesta</h2>
+        <p>Lo stesso libretto sul telefono dei vostri ospiti. Lo aprono con il QR code in copertina o con un link nel vostro messaggio Airbnb.</p>
+        <ul class="plain"><li>Otto lingue: italiano, inglese, francese, tedesco, spagnolo, arabo, cinese, ebraico.</li><li>I vostri indirizzi su una mappa, con il percorso dalla casa.</li><li>Il codice Wi‑Fi da copiare e il vostro numero da chiamare.</li></ul>
+        <p><a class="btn btn-navy" href="https://thomem.github.io/prototype/index.html" target="_blank" rel="noopener">Provare la demo</a></p>
       </div>
       <div class="phones">
         <div class="phone"><div class="scr"><img src="../img/ecran-accueil.webp" width="780" height="1688" loading="lazy" alt="Versione smartphone del libretto: home, Wi‑Fi e contatti"></div></div>
@@ -578,8 +573,8 @@ footer .palms{padding-bottom:30px}
 <div class="scallop" aria-hidden="true" style="background-color:var(--cream)"></div>
 <section class="sand" aria-labelledby="h-how" style="padding-top:72px">
   <div class="wrap">
-    <h2 id="h-how">Come funziona</h2>
-    <ol class="steps"><li><span class="when">Giorno 1</span><h3>Ci sentiamo</h3><p>30 minuti in videochiamata per parlarmi della casa, da dove volete. Poi vi mando una breve lista di domande.</p></li><li><span class="when">Settimana 1</span><h3>Scrivo e disegno</h3><p>Scrivo le pagine e creo copertina e motivi partendo dalla vostra casa e dalla vostra regione.</p></li><li><span class="when">Settimana 2</span><h3>Rileggete</h3><p>Ricevete il PDF e segnalate cosa cambiare. Sistemo tutto.</p></li><li><span class="when">Settimana 2</span><h3>Stampate</h3><p>File finale pronto per la tipografia, più link e QR code se avete scelto la versione smartphone.</p></li></ol>
+    <h2 id="h-how">Una o due settimane di lavoro</h2>
+    <ol class="steps"><li><h3>Una chiamata di 30 minuti</h3><p>In video. Mi parlate della casa, poi vi mando una lista di domande.</p></li><li><h3>Testi e disegni</h3><p>Scrivo le pagine, disegno la copertina e i motivi.</p></li><li><h3>Le vostre correzioni</h3><p>Leggete il PDF e mi dite che cosa non va. Due giri di correzioni sono compresi.</p></li><li><h3>Il file finale</h3><p>Un PDF per la tipografia, con il link e il QR code se avete scelto la versione smartphone.</p></li></ol>
   </div>
 </section>
 <div class="zig on-sand" aria-hidden="true"></div>
@@ -587,44 +582,44 @@ footer .palms{padding-bottom:30px}
 <section id="prix" aria-labelledby="h-pr">
   <div class="wrap">
     <h2 id="h-pr">Prezzi</h2>
-    <p class="muted" style="margin-top:12px">Un prezzo per alloggio per la creazione, pagato una volta.</p>
+    <p class="muted" style="margin-top:12px">Pagate la creazione una sola volta, per alloggio.</p>
     <div class="prices">
       <article class="price main">
         <h3>Libretto da stampare</h3>
         <p class="amount">199 €<small>per alloggio</small></p>
-        <p class="what">Quello che faccio di più.</p>
+        
         <ul><li>Testi e impaginazione su misura</li><li>Copertina e motivi disegnati per voi</li><li>Fino a 20 indirizzi</li><li>PDF pronto per la stampa, A4 o A5</li><li>Due giri di correzioni</li></ul>
         <a class="btn btn-gold" href="#contact" data-offre="0">Voglio questo libretto</a>
       </article>
       <article class="price">
         <h3>Libretto + versione smartphone</h3>
         <p class="amount">299 €<small>per alloggio</small></p>
-        <p class="what">La carta, e lo stesso online.</p>
+        
         <ul><li>Tutto il libretto da stampare</li><li>Versione smartphone, fino a 4 lingue</li><li>Mappa degli indirizzi</li><li>Link e QR code</li></ul>
         <a class="btn btn-navy" href="#contact" data-offre="1">Voglio entrambi</a>
       </article>
       <article class="price">
         <h3>Più alloggi</h3>
         <p class="amount" style="font-size:38px">Su preventivo</p>
-        <p class="what">Property manager, ville, proprietari di più case.</p>
+        <p class="what">Per i property manager e i proprietari di più case.</p>
         <ul><li>Un&#x27;identità comune per tutti i libretti</li><li>Prezzo scalare</li></ul>
         <a class="btn btn-navy" href="#contact" data-offre="2">Parliamone</a>
       </article>
     </div>
     <div class="sub pp">
-      <div><p class="sub-k">Su richiesta</p><h3>Lo stampo e ve lo spedisco</h3></div>
-      <p class="sub-p">Non volete occuparvi della tipografia? Stampo il libretto su carta spessa, con copertina plastificata e rilegatura robusta, e ve lo spedisco con pacco tracciato.</p>
+      <div><h3>Lo stampo e ve lo spedisco</h3></div>
+      <p class="sub-p">Stampo il libretto su carta spessa, con copertina plastificata e rilegatura robusta. Parte con pacco tracciato.</p>
       <p class="sub-a">+30 €<small>stampa e spedizione tracciata</small></p>
     </div>
     <div class="sub">
-      <div><p class="sub-k">Poi, se lo desiderate</p><h3>L&#x27;aggiornamento annuale</h3></div>
-      <p class="sub-p">Ogni anno riprendo con voi il libretto: indirizzi, orari, codici, nuove regole. Aggiorno il PDF da stampare e ospito la versione smartphone, così link e QR code continuano a funzionare.</p>
+      <div><h3>L&#x27;aggiornamento annuale</h3></div>
+      <p class="sub-p">Una volta all&#x27;anno rivediamo insieme indirizzi, orari e codici. Rifaccio il PDF e ospito la versione smartphone.</p>
       <p class="sub-a">30 €<small>all&#x27;anno</small></p>
     </div>
     <div class="sub pp" style="background:var(--navy);border-color:var(--navy);color:var(--on-dark)">
-      <div><p class="sub-k" style="color:var(--ochre)">Novità</p><h3 style="color:var(--on-dark)">Crea gratis il tuo welcome book digitale</h3></div>
-      <p class="sub-p" style="color:var(--on-dark-muted)">Inserisci i tuoi dati, l&#x27;anteprima si compone dal vivo.</p>
-      <p class="sub-a"><a class="btn btn-gold" href="../it/crea-welcome-book-digitale/">Prova →</a></p>
+      <div><h3 style="color:var(--on-dark)">Fare da soli il libretto digitale</h3></div>
+      <p class="sub-p" style="color:var(--on-dark-muted)">Inserite i dati dell&#x27;alloggio e vedete il libretto comporsi accanto. L&#x27;anteprima è gratuita.</p>
+      <p class="sub-a"><a class="btn btn-gold" href="../it/crea-welcome-book-digitale/">Provare</a></p>
     </div>
     <p class="small">Lingue aggiuntive su richiesta. Consegna tracciata in Francia e in Europa; per il resto del mondo, chiedetemi.</p>
   </div>
@@ -633,9 +628,9 @@ footer .palms{padding-bottom:30px}
 <div class="scallop" aria-hidden="true" style="background-color:var(--cream)"></div>
 <div class="sand"><section class="homeblog" id="conseils" aria-labelledby="h-blog">
   <div class="wrap">
-    <div class="head"><div class="text"><h2 id="h-blog">Consigli per gli host</h2><p class="muted">Guide pratiche per preparare l&#x27;arrivo dei vostri ospiti.</p></div>
+    <div class="head"><div class="text"><h2 id="h-blog">Consigli per gli host</h2></div>
     <a class="btn btn-navy" href="../it/blog/">Tutti i consigli</a></div>
-    <ul class="cards"><li><a class="card" href="../it/blog/cosa-inserire-nel-welcome-book/"><div class="paper"><img src="../img/livret-sommaire.webp" width="1400" height="990" alt="" loading=lazy></div><b>Cosa inserire nel welcome book</b><span>Cosa mettere nel welcome book di una casa vacanza o di un Airbnb: le dieci sezioni essenziali, nel giusto ordine, con esempi.</span><i>7 min di lettura</i></a></li><li><a class="card" href="../it/blog/checklist-prima-arrivo-ospiti/"><div class="paper"><img src="../img/v-checklist-it.webp" width="1400" height="990" alt="" loading=lazy></div><b>La checklist prima dell&#x27;arrivo degli ospiti</b><span>La checklist completa per preparare la casa vacanza o l&#x27;Airbnb prima di ogni arrivo: pulizie, biancheria, materiali di consumo, sicurezza, accoglienza.</span><i>6 min di lettura</i></a></li><li><a class="card" href="../it/blog/welcome-book-cartaceo-o-digitale/"><div class="paper"><img src="../img/livret-couverture.webp" width="1400" height="990" alt="" loading=lazy></div><b>Welcome book cartaceo o digitale?</b><span>Libretto di benvenuto di carta o versione online per smartphone? Vantaggi, limiti e la soluzione che unisce entrambi per case vacanza e Airbnb.</span><i>6 min di lettura</i></a></li><li><a class="card" href="../it/blog/welcome-book-villa-con-piscina/"><div class="paper"><img src="../img/v-piscine-it.webp" width="1400" height="990" alt="" loading=lazy></div><b>Il welcome book di una villa con piscina</b><span>Regole della piscina, sicurezza dei bambini, orari, manutenzione: cosa inserire nel welcome book di una villa o casa con piscina.</span><i>6 min di lettura</i></a></li><li><a class="card" href="../it/blog/welcome-book-property-manager-piu-alloggi/"><div class="paper"><img src="../img/v-conciergerie-it.webp" width="1400" height="990" alt="" loading=lazy></div><b>Welcome book per property manager</b><span>Come un property manager o chi gestisce più case vacanza può creare welcome book coerenti e facili da aggiornare per tutti gli alloggi.</span><i>6 min di lettura</i></a></li><li><a class="card" href="../it/blog/consigliare-indirizzi-agli-ospiti/"><div class="paper"><img src="../img/livret-ortigia.webp" width="1400" height="990" alt="" loading=lazy></div><b>Consigliare gli indirizzi agli ospiti</b><span>Come scegliere e presentare ristoranti, spiagge e visite nel welcome book della vostra casa vacanza: meno indirizzi, descritti meglio, davvero utili.</span><i>6 min di lettura</i></a></li></ul>
+    <ul class="cards"><li><a class="card" href="../it/blog/cosa-inserire-nel-welcome-book/"><div class="paper"><img src="../img/livret-sommaire.webp" width="1400" height="990" alt="" loading=lazy></div><b>Cosa inserire nel welcome book</b></a></li><li><a class="card" href="../it/blog/checklist-prima-arrivo-ospiti/"><div class="paper"><img src="../img/v-checklist-it.webp" width="1400" height="990" alt="" loading=lazy></div><b>La checklist prima dell&#x27;arrivo degli ospiti</b></a></li><li><a class="card" href="../it/blog/welcome-book-cartaceo-o-digitale/"><div class="paper"><img src="../img/livret-couverture.webp" width="1400" height="990" alt="" loading=lazy></div><b>Welcome book cartaceo o digitale?</b></a></li><li><a class="card" href="../it/blog/welcome-book-villa-con-piscina/"><div class="paper"><img src="../img/v-piscine-it.webp" width="1400" height="990" alt="" loading=lazy></div><b>Il welcome book di una villa con piscina</b></a></li><li><a class="card" href="../it/blog/welcome-book-property-manager-piu-alloggi/"><div class="paper"><img src="../img/v-conciergerie-it.webp" width="1400" height="990" alt="" loading=lazy></div><b>Welcome book per property manager</b></a></li><li><a class="card" href="../it/blog/consigliare-indirizzi-agli-ospiti/"><div class="paper"><img src="../img/livret-ortigia.webp" width="1400" height="990" alt="" loading=lazy></div><b>Consigliare gli indirizzi agli ospiti</b></a></li></ul>
   </div>
 </section></div>
 <section id="questions" aria-labelledby="h-q">
@@ -649,9 +644,8 @@ footer .palms{padding-bottom:30px}
   <div class="wrap">
     <div class="text">
       <h2 id="h-ct">Parlatemi della vostra casa</h2>
-      <p>Dove si trova, quanti ospiti, da dove vengono. Vi rispondo con una proposta e i tempi. Scrivo in italiano, inglese e francese.</p>
+      <p>Ditemi dov&#x27;è, quanti ospiti accoglie e da dove vengono. Potete scrivermi in italiano, in francese o in inglese.</p>
       <div class="mail"><code id="email">gustave.jeannin@gmail.com</code><button class="copy" type="button" id="copy">Copia</button></div>
-      <img class="leo" src="../img/leopard.webp" width="597" height="480" loading="lazy" alt="">
     </div>
     <form id="devis" novalidate>
       <input type="checkbox" name="botcheck" class="sr" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -682,7 +676,7 @@ footer .palms{padding-bottom:30px}
   <div class="wrap">
     <a class="brand" href="#top">GJ <i>Welcome Books</i></a>
     <span class="langs" style="border-color:rgba(251,247,240,.25)"><a class="l" style="color:var(--on-dark-muted)" href="../" hreflang="fr" lang="fr" title="Français">FR</a><a class="l" style="color:var(--on-dark-muted)" href="../en/" hreflang="en" lang="en" title="English">EN</a><a class="l" style="color:var(--on-dark-muted)" href="../it/" hreflang="it" lang="it" aria-current="page" title="Italiano">IT</a></span>
-    <p>Welcome book da stampare per case vacanza · Gustave · 2026</p>
+    <p>Welcome book da stampare. Gustave, 2026.</p>
   </div>
   <div class="palms" aria-hidden="true"><span class="palm" style="--c:var(--on-dark)"></span><span class="palm" style="--c:var(--terra)"></span><span class="palm" style="--c:var(--on-dark-muted)"></span></div>
 </footer>

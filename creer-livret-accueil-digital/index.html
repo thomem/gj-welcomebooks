@@ -22,7 +22,7 @@
 <meta property="og:url" content="https://thomem.github.io/gj-welcomebooks/creer-livret-accueil-digital/">
 <meta property="og:image" content="https://thomem.github.io/gj-welcomebooks/img/og-welcome-book.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23173A5E'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' text-anchor='middle' fill='%23E2A62A' font-style='italic'%3EGJ%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23CB8258'/%3E%3Cpath d='M32 6A26 26 0 0 0 32 58ZM32 6H58A26 26 0 0 1 32 32Z' fill='%23173A5E'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Karla:wght@400;500;700&display=swap">
@@ -514,6 +514,7 @@ footer .palms{padding-bottom:30px}
  ]
 }
 </script>
+<link rel="stylesheet" href="../assets/site.css">
 </head>
 <body>
 <header class="top">
@@ -530,10 +531,10 @@ footer .palms{padding-bottom:30px}
   </div>
 </header>
 <main id="top">
-<div class="wrap"><p class="bc"><a href="../">Accueil</a> › Créer son livret digital</p></div>
+<div class="wrap"><p class="bc"><a href="../">Accueil</a> / Créer son livret digital</p></div>
 <section class="gen-hero" style="padding-block:40px 30px" aria-labelledby="h1">
   <div class="wrap">
-    <p class="k">Gratuit · sans inscription</p>
+    <p class="k">Gratuit, sans inscription</p>
     <h1 id="h1">Créez votre livret d&#x27;accueil <span>digital</span> gratuitement</h1>
     <p class="lead">Remplissez les infos de votre logement : le Wi-Fi, l&#x27;arrivée, vos bonnes adresses. Le livret se construit sous vos yeux, dans le même style que ceux que je fais à la main.</p>
     <ul class="gen-pts"><li>L&#x27;aperçu est gratuit, en direct</li><li>6 styles régionaux au choix</li><li>En français, anglais ou italien</li></ul>
@@ -542,7 +543,7 @@ footer .palms{padding-bottom:30px}
 <section style="padding-top:0" aria-label="Créer son livret digital">
  <div class="wrap gen">
   <form id="gen" autocomplete="off" novalidate>
-    <a class="cm-top" href="#sur-mesure">Pas le temps de remplir ? Je le fais pour vous, sur mesure →</a>
+    <a class="cm-top" href="#sur-mesure">Pas le temps de remplir ? Je le fais pour vous, sur mesure</a>
     <div class="gen-tools"><span id="saved"></span><button type="button" id="reset">Recommencer à zéro</button></div>
     <fieldset><legend><b>1</b>Le logement</legend>
       <div><span class="sr">Style</span><div class="stl" role="radiogroup" aria-label="Style"><label><input type="radio" name="style" value="sicile" checked><i style="--s1:#173A5E;--s2:#C46F48"></i>Sicile</label><label><input type="radio" name="style" value="provence"><i style="--s1:#4A3C6B;--s2:#8C7BB5"></i>Provence</label><label><input type="radio" name="style" value="lisbonne"><i style="--s1:#16306B;--s2:#1E4FA0"></i>Lisbonne</label><label><input type="radio" name="style" value="amalfi"><i style="--s1:#13606A;--s2:#1C9AA1"></i>Amalfi</label><label><input type="radio" name="style" value="cyclades"><i style="--s1:#163F78;--s2:#1F5EA8"></i>Cyclades</label><label><input type="radio" name="style" value="marrakech"><i style="--s1:#173E37;--s2:#11705F"></i>Marrakech</label></div></div>
@@ -551,8 +552,8 @@ footer .palms{padding-bottom:30px}
       <label>Lieu (affiché en haut)<input name="place" placeholder="Ortigia · Syracuse · Sicile"></label>
       <label>Petit mot d&#x27;accueil<textarea name="intro" placeholder="Une maison au calme, à deux pas de la mer…" style="min-height:70px"></textarea></label>
       <label>Adresse du logement<input name="address" placeholder="12 Via del Mare, 96100 Siracusa"></label>
-      <div class="g2"><label>Hôte 1 · Prénom<input name="h0n"></label><label>Hôte 1 · Téléphone<input name="h0p" type="tel"></label></div>
-      <div class="g2"><label>Hôte 2 (facultatif) · Prénom<input name="h1n"></label><label>Hôte 2 (facultatif) · Téléphone<input name="h1p" type="tel"></label></div>
+      <div class="g2"><label>Hôte 1, prénom<input name="h0n"></label><label>Hôte 1, téléphone<input name="h0p" type="tel"></label></div>
+      <div class="g2"><label>Hôte 2 (facultatif), prénom<input name="h1n"></label><label>Hôte 2 (facultatif), téléphone<input name="h1p" type="tel"></label></div>
     </fieldset>
     <fieldset><legend><b>2</b>Arrivée et départ</legend>
       <div class="g2"><label>Arrivée à partir de<input name="checkin" type="time"></label><label>Départ avant<input name="checkout" type="time"></label></div>
@@ -582,7 +583,7 @@ Silence après 23 h"></textarea></label>
     <fieldset><legend><b>6</b>Urgences</legend>
       <div class="g3"><label>Numéro d&#x27;urgence<input name="emergency" placeholder="112"></label><label>Médecin<input name="doctor"></label><label>Pharmacie la plus proche<input name="pharmacy"></label></div>
     </fieldset>
-    <a class="btn btn-gold" href="#obtenir" style="align-self:flex-start">Recevoir mon livret en ligne →</a>
+    <a class="btn btn-gold" href="#obtenir" style="align-self:flex-start">Recevoir mon livret en ligne</a>
   </form>
   <aside class="pv" id="apercu" aria-labelledby="h-pv">
     <h2 id="h-pv">Aperçu</h2>
@@ -593,7 +594,7 @@ Silence après 23 h"></textarea></label>
     <div class="dlov" id="dlov" hidden role="dialog" aria-modal="true" aria-label="Télécharger en photo"><div class="dlbox"><img alt="Télécharger en photo"><p>Si le téléchargement ne démarre pas : sur téléphone, appuyez longuement sur l&#x27;image puis « Enregistrer » ; sur ordinateur, clic droit puis « Enregistrer l&#x27;image sous ».</p><div class="dlact"><a class="btn btn-gold">Enregistrer la photo</a><button type="button" class="btn btn-navy" id="dlclose">Fermer</button></div></div></div>
   </aside>
  </div>
- <a class="btn btn-navy pvjump" href="#apercu">Aperçu ↑</a>
+ <a class="btn btn-navy pvjump" href="#apercu">Aperçu</a>
 </section>
 
 <div class="scallop" aria-hidden="true" style="background-color:var(--cream)"></div>
@@ -624,7 +625,7 @@ Silence après 23 h"></textarea></label>
 <section id="sur-mesure" aria-labelledby="h-cm">
   <div class="wrap cm">
     <div class="text"><p class="k">Sur mesure</p><h2 id="h-cm">Pas le temps ? Je le fais pour vous</h2><p class="muted">Je vous pose les bonnes questions, j&#x27;écris les textes, je dessine la couverture et je mets tout en page. Chaque livret est fait à la main, pour votre maison.</p>
-      <a class="lnk" href="../#livret">Voir le livret en détail et tous les prix →</a></div>
+      <a class="lnk" href="../#livret">Voir le livret en détail et tous les prix</a></div>
     <div class="cm-cards">
       <article class="offer"><img src="../img/livret-couverture.webp" width="1400" height="990" loading="lazy" alt="Livret à imprimer"><h3>Livret à imprimer</h3><p class="amt">199 €</p><ul><li>Textes et mise en page sur mesure</li><li>Couverture et motifs dessinés pour vous</li><li>Jusqu&#x27;à 20 adresses</li><li>PDF prêt pour l&#x27;imprimeur, A4 ou A5</li></ul><a class="btn btn-gold" href="../?offre=0#contact">Je veux ce livret</a></article>
       <article class="offer"><img src="../img/ecran-accueil-crop.webp" width="1400" height="990" loading="lazy" alt="Livret + version téléphone"><h3>Livret + version téléphone</h3><p class="amt">299 €</p><ul><li>Tout le livret à imprimer</li><li>Version téléphone, jusqu&#x27;à 4 langues</li><li>Carte des adresses</li><li>Lien et QR code</li></ul><a class="btn btn-navy" href="../?offre=1#contact">Je veux les deux</a></article>
@@ -640,7 +641,7 @@ Silence après 23 h"></textarea></label>
   </div>
 </section>
 <section id="questions" aria-labelledby="h-q" style="padding-top:0">
-  <div class="wrap"><h2 id="h-q">Questions fréquentes</h2><div class="faq"><details open><summary>C&#x27;est vraiment gratuit ?</summary><p>Oui : remplir le livret, voir l&#x27;aperçu en direct et le télécharger en photo ne coûte rien et ne demande pas d&#x27;inscription. La photo porte mes coordonnées en bas de chaque page. La mise en ligne à votre nom, avec lien et QR code, coûte 49 € (première année d&#x27;hébergement incluse).</p></details><details><summary>Mes informations sont-elles envoyées quelque part ?</summary><p>Non, tant que vous ne cliquez pas sur « Envoyer mon livret ». Le brouillon reste sur votre appareil. Quand vous l&#x27;envoyez, il arrive uniquement dans ma boîte mail.</p></details><details><summary>Comment mes voyageurs ouvrent le livret ?</summary><p>Ils scannent le QR code affiché dans le logement, ou ouvrent le lien que vous leur envoyez avant l&#x27;arrivée. Rien à installer.</p></details><details><summary>Je peux le modifier ensuite ?</summary><p>Oui. Envoyez-moi les changements par e-mail (nouveau code, nouvelle adresse) et je mets le livret à jour. C&#x27;est compris pendant un an, puis 30 €/an.</p></details><details><summary>Et si je veux aussi un livret imprimé ?</summary><p>Je fais aussi des livrets imprimables sur mesure, écrits et mis en page à la main. Les prix sont sur la page d&#x27;accueil.</p></details><details><summary>Vous pouvez le faire à ma place ?</summary><p>Oui, c&#x27;est même mon métier : je crée des livrets d&#x27;accueil sur mesure, à imprimer (199 €) ou à imprimer et sur téléphone (299 €). Vous me racontez votre maison, j&#x27;écris et je mets en page.</p></details></div></div>
+  <div class="wrap"><h2 id="h-q">Questions fréquentes</h2><div class="faq"><details open><summary>C&#x27;est vraiment gratuit ?</summary><p>Oui : remplir le livret, voir l&#x27;aperçu en direct et le télécharger en photo ne coûte rien et ne demande pas d&#x27;inscription. La photo porte mes coordonnées en bas de chaque page. La mise en ligne à votre nom, avec lien et QR code, coûte 49 € (première année d&#x27;hébergement incluse).</p></details><details><summary>Mes informations sont-elles envoyées quelque part ?</summary><p>Non, tant que vous ne cliquez pas sur « Envoyer mon livret ». Le brouillon reste sur votre appareil. Quand vous l&#x27;envoyez, il arrive uniquement dans ma boîte mail.</p></details><details><summary>Comment mes voyageurs ouvrent le livret ?</summary><p>Ils scannent le QR code affiché dans le logement, ou ouvrent le lien que vous leur envoyez avant l&#x27;arrivée. Rien à installer.</p></details><details><summary>Je peux le modifier ensuite ?</summary><p>Oui. Envoyez-moi les changements par e-mail (nouveau code, nouvelle adresse) et je mets le livret à jour. C&#x27;est compris pendant un an, puis 30 €/an.</p></details><details><summary>Et si je veux aussi un livret imprimé ?</summary><p>Je fais aussi des livrets imprimables sur mesure, écrits et mis en page à la main. Les prix sont sur la page d&#x27;accueil.</p></details><details><summary>Vous pouvez le faire à ma place ?</summary><p>Oui, c&#x27;est même mon métier : je crée des livrets d&#x27;accueil sur mesure, à imprimer (199 €) ou à imprimer et sur téléphone (299 €). Vous me racontez votre maison, j&#x27;écris et je mets en page.</p></details></div></div>
 </section>
 </main>
 <footer>
@@ -648,7 +649,7 @@ Silence après 23 h"></textarea></label>
   <div class="wrap">
     <a class="brand" href="../">GJ <i>Welcome Books</i></a>
     <span class="langs" style="border-color:rgba(251,247,240,.25)"><a class="l" style="color:var(--on-dark-muted)" href="../creer-livret-accueil-digital/" hreflang="fr" lang="fr" aria-current="page">FR</a><a class="l" style="color:var(--on-dark-muted)" href="../en/create-digital-welcome-book/" hreflang="en" lang="en">EN</a><a class="l" style="color:var(--on-dark-muted)" href="../it/crea-welcome-book-digitale/" hreflang="it" lang="it">IT</a></span>
-    <p>Livrets d&#x27;accueil à imprimer pour locations de vacances · Gustave · 2026</p>
+    <p>Livrets d&#x27;accueil à imprimer. Gustave, 2026.</p>
   </div>
   <div class="palms" aria-hidden="true"><span class="palm" style="--c:var(--on-dark)"></span><span class="palm" style="--c:var(--terra)"></span><span class="palm" style="--c:var(--on-dark-muted)"></span></div>
 </footer>

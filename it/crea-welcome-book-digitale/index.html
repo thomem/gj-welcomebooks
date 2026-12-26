@@ -22,7 +22,7 @@
 <meta property="og:url" content="https://thomem.github.io/gj-welcomebooks/it/crea-welcome-book-digitale/">
 <meta property="og:image" content="https://thomem.github.io/gj-welcomebooks/img/og-welcome-book.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23173A5E'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' text-anchor='middle' fill='%23E2A62A' font-style='italic'%3EGJ%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23CB8258'/%3E%3Cpath d='M32 6A26 26 0 0 0 32 58ZM32 6H58A26 26 0 0 1 32 32Z' fill='%23173A5E'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Karla:wght@400;500;700&display=swap">
@@ -514,6 +514,7 @@ footer .palms{padding-bottom:30px}
  ]
 }
 </script>
+<link rel="stylesheet" href="../../assets/site.css">
 </head>
 <body>
 <header class="top">
@@ -530,10 +531,10 @@ footer .palms{padding-bottom:30px}
   </div>
 </header>
 <main id="top">
-<div class="wrap"><p class="bc"><a href="../../it/">Home</a> › Crea un welcome book digitale</p></div>
+<div class="wrap"><p class="bc"><a href="../../it/">Home</a> / Crea un welcome book digitale</p></div>
 <section class="gen-hero" style="padding-block:40px 30px" aria-labelledby="h1">
   <div class="wrap">
-    <p class="k">Gratis · senza registrazione</p>
+    <p class="k">Gratis, senza registrazione</p>
     <h1 id="h1">Crea il tuo welcome book <span>digitale</span> gratis</h1>
     <p class="lead">Inserisci i dati della tua casa: il Wi-Fi, il check-in, i tuoi indirizzi preferiti. Il welcome book si compone mentre scrivi, nello stesso stile di quelli che faccio a mano.</p>
     <ul class="gen-pts"><li>Anteprima gratuita dal vivo</li><li>6 stili regionali a scelta</li><li>In italiano, inglese o francese</li></ul>
@@ -542,7 +543,7 @@ footer .palms{padding-bottom:30px}
 <section style="padding-top:0" aria-label="Crea un welcome book digitale">
  <div class="wrap gen">
   <form id="gen" autocomplete="off" novalidate>
-    <a class="cm-top" href="#sur-mesure">Non hai tempo di compilarlo? Lo faccio io, su misura →</a>
+    <a class="cm-top" href="#sur-mesure">Non hai tempo di compilarlo? Lo faccio io, su misura</a>
     <div class="gen-tools"><span id="saved"></span><button type="button" id="reset">Ricomincia da zero</button></div>
     <fieldset><legend><b>1</b>La casa</legend>
       <div><span class="sr">Stile</span><div class="stl" role="radiogroup" aria-label="Stile"><label><input type="radio" name="style" value="sicile" checked><i style="--s1:#173A5E;--s2:#C46F48"></i>Sicilia</label><label><input type="radio" name="style" value="provence"><i style="--s1:#4A3C6B;--s2:#8C7BB5"></i>Provenza</label><label><input type="radio" name="style" value="lisbonne"><i style="--s1:#16306B;--s2:#1E4FA0"></i>Lisbona</label><label><input type="radio" name="style" value="amalfi"><i style="--s1:#13606A;--s2:#1C9AA1"></i>Amalfi</label><label><input type="radio" name="style" value="cyclades"><i style="--s1:#163F78;--s2:#1F5EA8"></i>Cicladi</label><label><input type="radio" name="style" value="marrakech"><i style="--s1:#173E37;--s2:#11705F"></i>Marrakech</label></div></div>
@@ -551,8 +552,8 @@ footer .palms{padding-bottom:30px}
       <label>Luogo (in alto)<input name="place" placeholder="Ortigia · Siracusa · Sicilia"></label>
       <label>Breve messaggio di benvenuto<textarea name="intro" placeholder="Una casa tranquilla a due passi dal mare…" style="min-height:70px"></textarea></label>
       <label>Indirizzo della casa<input name="address" placeholder="Via del Mare 12, 96100 Siracusa"></label>
-      <div class="g2"><label>Host 1 · Nome<input name="h0n"></label><label>Host 1 · Telefono<input name="h0p" type="tel"></label></div>
-      <div class="g2"><label>Host 2 (facoltativo) · Nome<input name="h1n"></label><label>Host 2 (facoltativo) · Telefono<input name="h1p" type="tel"></label></div>
+      <div class="g2"><label>Host 1, nome<input name="h0n"></label><label>Host 1, telefono<input name="h0p" type="tel"></label></div>
+      <div class="g2"><label>Host 2 (facoltativo), nome<input name="h1n"></label><label>Host 2 (facoltativo), telefono<input name="h1p" type="tel"></label></div>
     </fieldset>
     <fieldset><legend><b>2</b>Arrivo e partenza</legend>
       <div class="g2"><label>Check-in dalle<input name="checkin" type="time"></label><label>Check-out entro le<input name="checkout" type="time"></label></div>
@@ -582,7 +583,7 @@ Silenzio dopo le 23"></textarea></label>
     <fieldset><legend><b>6</b>Emergenze</legend>
       <div class="g3"><label>Numero di emergenza<input name="emergency" placeholder="112"></label><label>Medico<input name="doctor"></label><label>Farmacia più vicina<input name="pharmacy"></label></div>
     </fieldset>
-    <a class="btn btn-gold" href="#obtenir" style="align-self:flex-start">Ricevi il mio welcome book online →</a>
+    <a class="btn btn-gold" href="#obtenir" style="align-self:flex-start">Ricevi il mio welcome book online</a>
   </form>
   <aside class="pv" id="apercu" aria-labelledby="h-pv">
     <h2 id="h-pv">Anteprima</h2>
@@ -593,7 +594,7 @@ Silenzio dopo le 23"></textarea></label>
     <div class="dlov" id="dlov" hidden role="dialog" aria-modal="true" aria-label="Scarica come foto"><div class="dlbox"><img alt="Scarica come foto"><p>Se il download non parte: sul telefono tieni premuto sull&#x27;immagine e poi «Salva»; sul computer, clic destro e «Salva immagine con nome».</p><div class="dlact"><a class="btn btn-gold">Salva la foto</a><button type="button" class="btn btn-navy" id="dlclose">Chiudi</button></div></div></div>
   </aside>
  </div>
- <a class="btn btn-navy pvjump" href="#apercu">Anteprima ↑</a>
+ <a class="btn btn-navy pvjump" href="#apercu">Anteprima</a>
 </section>
 
 <div class="scallop" aria-hidden="true" style="background-color:var(--cream)"></div>
@@ -624,7 +625,7 @@ Silenzio dopo le 23"></textarea></label>
 <section id="sur-mesure" aria-labelledby="h-cm">
   <div class="wrap cm">
     <div class="text"><p class="k">Su misura</p><h2 id="h-cm">Non hai tempo? Lo faccio io per te</h2><p class="muted">Ti faccio le domande giuste, scrivo i testi, disegno la copertina e impagino tutto. Ogni welcome book è fatto a mano, per la tua casa.</p>
-      <a class="lnk" href="../../it/#livret">Vedi il libretto nel dettaglio e tutti i prezzi →</a></div>
+      <a class="lnk" href="../../it/#livret">Vedi il libretto nel dettaglio e tutti i prezzi</a></div>
     <div class="cm-cards">
       <article class="offer"><img src="../../img/livret-couverture.webp" width="1400" height="990" loading="lazy" alt="Libretto da stampare"><h3>Libretto da stampare</h3><p class="amt">199 €</p><ul><li>Testi e impaginazione su misura</li><li>Copertina e motivi disegnati per voi</li><li>Fino a 20 indirizzi</li><li>PDF pronto per la stampa, A4 o A5</li></ul><a class="btn btn-gold" href="../../it/?offre=0#contact">Voglio questo libretto</a></article>
       <article class="offer"><img src="../../img/ecran-accueil-crop.webp" width="1400" height="990" loading="lazy" alt="Libretto + versione smartphone"><h3>Libretto + versione smartphone</h3><p class="amt">299 €</p><ul><li>Tutto il libretto da stampare</li><li>Versione smartphone, fino a 4 lingue</li><li>Mappa degli indirizzi</li><li>Link e QR code</li></ul><a class="btn btn-navy" href="../../it/?offre=1#contact">Voglio entrambi</a></article>
@@ -648,7 +649,7 @@ Silenzio dopo le 23"></textarea></label>
   <div class="wrap">
     <a class="brand" href="../../it/">GJ <i>Welcome Books</i></a>
     <span class="langs" style="border-color:rgba(251,247,240,.25)"><a class="l" style="color:var(--on-dark-muted)" href="../../creer-livret-accueil-digital/" hreflang="fr" lang="fr">FR</a><a class="l" style="color:var(--on-dark-muted)" href="../../en/create-digital-welcome-book/" hreflang="en" lang="en">EN</a><a class="l" style="color:var(--on-dark-muted)" href="../../it/crea-welcome-book-digitale/" hreflang="it" lang="it" aria-current="page">IT</a></span>
-    <p>Welcome book da stampare per case vacanza · Gustave · 2026</p>
+    <p>Welcome book da stampare. Gustave, 2026.</p>
   </div>
   <div class="palms" aria-hidden="true"><span class="palm" style="--c:var(--on-dark)"></span><span class="palm" style="--c:var(--terra)"></span><span class="palm" style="--c:var(--on-dark-muted)"></span></div>
 </footer>
