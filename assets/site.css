@@ -122,3 +122,14 @@ footer p a{margin-left:12px}
 /* total dans le formulaire */
 .ftot{background:var(--cream);border-left:6px solid var(--terra);padding:14px 18px}.ftot p{font-weight:700;color:var(--navy)}.ftot small{display:block;margin-top:4px;color:var(--muted)}
 #devis .row:has(#f-offre){grid-template-columns:1fr}#devis select{padding-left:10px;text-overflow:ellipsis}
+
+/* modèle gratuit ou sur mesure */
+.choix{padding-block:72px 64px}.chx{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:32px}
+.cx{display:flex;flex-direction:column;align-items:flex-start;gap:12px;background:#fff;border-top:8px solid var(--terra);padding:28px;color:var(--ink);text-decoration:none}
+.cx2{background:var(--navy);color:var(--on-dark);border-color:var(--gold)}.cx2 h3{color:var(--on-dark)}.cx h3{font-size:27px}.cx .btn{margin-top:auto}
+.cxi{display:flex;gap:16px;justify-content:center;align-items:center;width:100%;height:250px;background:var(--sand);padding:20px;margin-bottom:8px}.cxi img{max-height:100%;max-width:100%;width:auto;height:auto;min-width:0;object-fit:contain;box-shadow:0 6px 16px rgba(30,14,4,.2)}.cx2 .cxi{background:url(../img/carreaux-bleus.webp) center/cover}
+.nav .nm{font-weight:700}
+.pt{margin-top:22px;font-weight:700}.pt a{color:#F0B93F;text-underline-offset:4px}
+@media (max-width:760px){.chx{grid-template-columns:1fr}.cxi{height:210px}.choix{padding-block:48px 40px}}
+@media (min-width:421px) and (max-width:1080px){.nav a.nm:not(.btn):not(.l){display:inline}}
+@media (max-width:420px){.nav a.nm:not(.btn):not(.l){display:none}}
