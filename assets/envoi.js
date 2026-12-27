@@ -1,5 +1,5 @@
-// Envoi des formulaires. Tant que GJ_URL est vide, ou en cas de panne, on passe par Web3Forms.
-var GJ_URL='';
+// Envoi des formulaires. En cas de panne, on passe par Web3Forms.
+var GJ_URL='https://script.google.com/macros/s/AKfycbxhziGV6bRtZtNQmPreBXPc1Qx8nCwLNJciZX1QHy51yvU-dySe4cuj8lVkEJyWpSuF/exec';
 function gjEnvoi(o){
   var w=function(){return fetch('https://api.web3forms.com/submit',o)};
   if(!GJ_URL)return w();
