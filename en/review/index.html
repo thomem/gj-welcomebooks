@@ -342,13 +342,14 @@ footer .palms{padding-bottom:30px}
   </div>
   <div class="palms" aria-hidden="true"><span class="palm" style="--c:var(--on-dark)"></span><span class="palm" style="--c:var(--terra)"></span><span class="palm" style="--c:var(--on-dark-muted)"></span></div>
 </footer>
+<script src="../../assets/envoi.js"></script>
 <script>
 (function(){var T={"er": "I need your first name, email, review and consent.", "ok": "Thank you, your review has arrived.", "ko": "It didn't send. Write to me at gjwelcomebooks@gmail.com."},f=document.getElementById('av'),m=document.getElementById('avm'),b=f.querySelector('button');
 f.addEventListener('submit',function(ev){ev.preventDefault();m.hidden=false;
 if(f.botcheck.checked)return;
 if(!f.nom.value.trim()||!/^\S+@\S+\.\S+$/.test(f.email.value.trim())||!f.avis.value.trim()||!f.accord.checked){m.textContent=T.er;return}
 b.disabled=true;
-fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:'b991da2b-bfb3-48ed-84df-72043345ddb6',subject:'Nouvel avis — '+f.nom.value.trim(),from_name:'GJ Welcome Books',name:f.nom.value.trim(),email:f.email.value.trim(),lieu:f.lieu.value,avis:f.avis.value,accord_publication:'oui',langue:document.documentElement.lang})})
+gjEnvoi({method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:'b991da2b-bfb3-48ed-84df-72043345ddb6',subject:'Nouvel avis — '+f.nom.value.trim(),from_name:'GJ Welcome Books',name:f.nom.value.trim(),email:f.email.value.trim(),lieu:f.lieu.value,avis:f.avis.value,accord_publication:'oui',langue:document.documentElement.lang})})
 .then(function(r){return r.json()}).then(function(j){if(!j.success)throw 0;m.textContent=T.ok;f.reset()}).catch(function(){m.textContent=T.ko}).finally(function(){b.disabled=false})})})();
 </script>
 </body>

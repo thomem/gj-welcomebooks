@@ -688,6 +688,7 @@ footer .palms{padding-bottom:30px}
   <div class="palms" aria-hidden="true"><span class="palm" style="--c:var(--on-dark)"></span><span class="palm" style="--c:var(--terra)"></span><span class="palm" style="--c:var(--on-dark-muted)"></span></div>
 </footer>
 
+<script src="../assets/envoi.js"></script>
 <script>
 (function(){
   var T={"copy": "Copy", "copied": "Copied", "selected": "Selected", "f_err": "I need your name and email to reply.", "f_ok": "Your email app is opening with the message ready. If nothing opens, write to me at ", "f_subj": "Welcome book", "f_sending": "Sending…", "f_done": "Thank you, your message has arrived. I'll get back to you soon.", "f_fail": "Sending didn't work. Write to me directly at "}, email='gjwelcomebooks@gmail.com';
@@ -719,7 +720,7 @@ footer .palms{padding-bottom:30px}
     var body=nom+'\n'+mail+'\n'+(tel||'-')+'\n'+f.lieu.value+'\n'+sel.value+' / '+stv+' / impression : '+imp+'\n'+tot.textContent+'\n\n'+f.message.value;
     if(!KEY){ok.textContent=T.f_ok+email+'.';location.href='mailto:'+email+'?subject='+encodeURIComponent(T.f_subj+' — '+nom)+'&body='+encodeURIComponent(body);return}
     btn.disabled=true;ok.textContent=T.f_sending;
-    fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
+    gjEnvoi({method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
       body:JSON.stringify({access_key:KEY,subject:T.f_subj+' — '+nom,from_name:'GJ Welcome Books',name:nom,email:mail,telephone:tel||'-',logement:f.lieu.value,offre:sel.value,prix_affiche:tot.textContent,style:stv,impression_envoi:imp,message:f.message.value,langue:document.documentElement.lang})})
     .then(function(r){return r.json()}).then(function(j){if(j.success){ok.textContent=T.f_done;f.reset();total()}else throw 0})
     .catch(function(){ok.textContent=T.f_fail+email+'.'}).finally(function(){btn.disabled=false});
