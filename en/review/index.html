@@ -343,7 +343,7 @@ footer .palms{padding-bottom:30px}
   <div class="palms" aria-hidden="true"><span class="palm" style="--c:var(--on-dark)"></span><span class="palm" style="--c:var(--terra)"></span><span class="palm" style="--c:var(--on-dark-muted)"></span></div>
 </footer>
 <script>
-(function(){var T={"er": "I need your first name, email, review and consent.", "ok": "Thank you, your review has arrived.", "ko": "It didn't send. Write to me at gustave.jeannin@gmail.com."},f=document.getElementById('av'),m=document.getElementById('avm'),b=f.querySelector('button');
+(function(){var T={"er": "I need your first name, email, review and consent.", "ok": "Thank you, your review has arrived.", "ko": "It didn't send. Write to me at gjwelcomebooks@gmail.com."},f=document.getElementById('av'),m=document.getElementById('avm'),b=f.querySelector('button');
 f.addEventListener('submit',function(ev){ev.preventDefault();m.hidden=false;
 if(f.botcheck.checked)return;
 if(!f.nom.value.trim()||!/^\S+@\S+\.\S+$/.test(f.email.value.trim())||!f.avis.value.trim()||!f.accord.checked){m.textContent=T.er;return}

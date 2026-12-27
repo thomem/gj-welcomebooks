@@ -343,7 +343,7 @@ footer .palms{padding-bottom:30px}
   <div class="palms" aria-hidden="true"><span class="palm" style="--c:var(--on-dark)"></span><span class="palm" style="--c:var(--terra)"></span><span class="palm" style="--c:var(--on-dark-muted)"></span></div>
 </footer>
 <script>
-(function(){var T={"er": "Il me faut votre prénom, votre e‑mail, votre avis et votre accord.", "ok": "Merci, votre avis est bien arrivé.", "ko": "L'envoi n'a pas marché. Écrivez-moi à gustave.jeannin@gmail.com."},f=document.getElementById('av'),m=document.getElementById('avm'),b=f.querySelector('button');
+(function(){var T={"er": "Il me faut votre prénom, votre e‑mail, votre avis et votre accord.", "ok": "Merci, votre avis est bien arrivé.", "ko": "L'envoi n'a pas marché. Écrivez-moi à gjwelcomebooks@gmail.com."},f=document.getElementById('av'),m=document.getElementById('avm'),b=f.querySelector('button');
 f.addEventListener('submit',function(ev){ev.preventDefault();m.hidden=false;
 if(f.botcheck.checked)return;
 if(!f.nom.value.trim()||!/^\S+@\S+\.\S+$/.test(f.email.value.trim())||!f.avis.value.trim()||!f.accord.checked){m.textContent=T.er;return}

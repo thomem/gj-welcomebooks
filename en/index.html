@@ -41,7 +41,7 @@
    "description": "Custom printable welcome book for your Airbnb or holiday rental: writing, illustrations and layout, print-ready. Optional multilingual phone version.",
    "url": "https://thomem.github.io/gj-welcomebooks/en/",
    "image": "https://thomem.github.io/gj-welcomebooks/img/og-welcome-book.jpg",
-   "email": "gustave.jeannin@gmail.com",
+   "email": "gjwelcomebooks@gmail.com",
    "founder": {
     "@type": "Person",
     "name": "Gustave"
@@ -650,7 +650,7 @@ footer .palms{padding-bottom:30px}
     <div class="text">
       <h2 id="h-ct">Tell me about your house</h2>
       <p>Tell me where it is, how many guests it sleeps and where they come from. You can write to me in English, French or Italian.</p>
-      <div class="mail"><code id="email">gustave.jeannin@gmail.com</code><button class="copy" type="button" id="copy">Copy</button></div>
+      <div class="mail"><code id="email">gjwelcomebooks@gmail.com</code><button class="copy" type="button" id="copy">Copy</button></div>
     </div>
     <form id="devis" novalidate>
       <input type="checkbox" name="botcheck" class="sr" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -663,11 +663,12 @@ footer .palms{padding-bottom:30px}
         <label for="f-lieu">Where the property is<input id="f-lieu" name="lieu" placeholder="E.g. Syracuse, Lisbon, Mykonos"></label>
       </div>
       <div class="row">
-        <label for="f-offre">What you&#x27;re interested in<select id="f-offre" name="offre"><option>Printable book</option><option>Book + phone version</option><option>Several properties</option><option>Not sure yet</option></select></label>
+        <label for="f-offre">What you&#x27;re interested in<select id="f-offre" name="offre"><option>Printable book: €199</option><option>Book + phone version: €299</option><option>Several properties: on quote</option><option>Not sure yet</option></select></label>
         <label for="f-style">Preferred style<select id="f-style" name="style"><option value="sicile">Sicily</option><option value="provence">Provence</option><option value="lisbonne">Lisbon</option><option value="amalfi">Amalfi</option><option value="cyclades">Cyclades</option><option value="marrakech">Marrakech</option><option value="?">Not sure yet</option></select></label>
       </div>
-      <label class="chk" for="f-print"><input id="f-print" name="impression" type="checkbox"><span>I also want the printed book, shipped tracked (+€30)</span></label>
+      <label class="chk" for="f-print"><input id="f-print" name="impression" type="checkbox"><span>One printed copy, shipped tracked, in France or Europe: + €30</span></label>
       <label for="f-msg">A few words about the house<textarea id="f-msg" name="message" placeholder="Your listing link, number of bedrooms, your guests&#x27; languages…"></textarea></label>
+      <div class="ftot"><p id="ftot" aria-live="polite">Total: €199, paid once.</p><small>Sending this form commits you to nothing.</small></div>
       <button class="btn btn-navy" type="submit">Send</button>
       <p class="ok" id="ok" hidden></p>
     </form>
@@ -688,7 +689,7 @@ footer .palms{padding-bottom:30px}
 
 <script>
 (function(){
-  var T={"copy": "Copy", "copied": "Copied", "selected": "Selected", "f_err": "I need your name and email to reply.", "f_ok": "Your email app is opening with the message ready. If nothing opens, write to me at ", "f_subj": "Welcome book", "f_sending": "Sending…", "f_done": "Thank you, your message has arrived. I'll get back to you soon.", "f_fail": "Sending didn't work. Write to me directly at "}, email='gustave.jeannin@gmail.com';
+  var T={"copy": "Copy", "copied": "Copied", "selected": "Selected", "f_err": "I need your name and email to reply.", "f_ok": "Your email app is opening with the message ready. If nothing opens, write to me at ", "f_subj": "Welcome book", "f_sending": "Sending…", "f_done": "Thank you, your message has arrived. I'll get back to you soon.", "f_fail": "Sending didn't work. Write to me directly at "}, email='gjwelcomebooks@gmail.com';
   var copy=document.getElementById('copy');
   copy.addEventListener('click',function(){
     var sel=function(){var r=document.createRange();r.selectNodeContents(document.getElementById('email'));var s=getSelection();s.removeAllRanges();s.addRange(r);copy.textContent=T.selected};
@@ -698,7 +699,10 @@ footer .palms{padding-bottom:30px}
   var sty=document.getElementById('f-style');
   document.querySelectorAll('[data-style]').forEach(function(a){a.addEventListener('click',function(){sty.value=a.dataset.style})});
   try{var q=new URLSearchParams(location.search).get('offre');if(q!==null&&sel.options[+q])sel.selectedIndex=+q}catch(e){}
-  document.querySelectorAll('[data-offre]').forEach(function(a){a.addEventListener('click',function(){sel.selectedIndex=+a.dataset.offre})});
+  document.querySelectorAll('[data-offre]').forEach(function(a){a.addEventListener('click',function(){sel.selectedIndex=+a.dataset.offre;total()})});
+  var P={"t": "Total: €{n}, paid once.", "y": "Total: €{n}, first year online included. Then €30 a year to keep the phone version.", "m": "Price on quote, depending on the number of properties.", "u": "From €199 to €329 per property. We choose together.", "s": "Sending this form commits you to nothing."},prt=document.getElementById('f-print'),tot=document.getElementById('ftot');
+  function total(){var i=sel.selectedIndex,n=(i==1?299:199)+(prt.checked?30:0);tot.textContent=(i==0?P.t:i==1?P.y:i==2?P.m:P.u).replace('{n}',n)}
+  sel.addEventListener('change',total);prt.addEventListener('change',total);total();
   var strip=document.getElementById('strip');
   function step(d){var f=strip.querySelector('figure');strip.scrollBy({left:d*(f.offsetWidth+22),behavior:'smooth'})}
   document.getElementById('prev').onclick=function(){step(-1)};
@@ -712,12 +716,12 @@ footer .palms{padding-bottom:30px}
     if(!nom||!/^\S+@\S+\.\S+$/.test(mail)){ok.textContent=T.f_err;return}
     if(f.botcheck.checked)return;
     var stv=sty.options[sty.selectedIndex].text;
-    var body=nom+'\n'+mail+'\n'+(tel||'-')+'\n'+f.lieu.value+'\n'+sel.value+' / '+stv+' / impression : '+imp+'\n\n'+f.message.value;
+    var body=nom+'\n'+mail+'\n'+(tel||'-')+'\n'+f.lieu.value+'\n'+sel.value+' / '+stv+' / impression : '+imp+'\n'+tot.textContent+'\n\n'+f.message.value;
     if(!KEY){ok.textContent=T.f_ok+email+'.';location.href='mailto:'+email+'?subject='+encodeURIComponent(T.f_subj+' — '+nom)+'&body='+encodeURIComponent(body);return}
     btn.disabled=true;ok.textContent=T.f_sending;
     fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
-      body:JSON.stringify({access_key:KEY,subject:T.f_subj+' — '+nom,from_name:'GJ Welcome Books',name:nom,email:mail,telephone:tel||'-',logement:f.lieu.value,offre:sel.value,style:stv,impression_envoi:imp,message:f.message.value,langue:document.documentElement.lang})})
-    .then(function(r){return r.json()}).then(function(j){if(j.success){ok.textContent=T.f_done;f.reset()}else throw 0})
+      body:JSON.stringify({access_key:KEY,subject:T.f_subj+' — '+nom,from_name:'GJ Welcome Books',name:nom,email:mail,telephone:tel||'-',logement:f.lieu.value,offre:sel.value,prix_affiche:tot.textContent,style:stv,impression_envoi:imp,message:f.message.value,langue:document.documentElement.lang})})
+    .then(function(r){return r.json()}).then(function(j){if(j.success){ok.textContent=T.f_done;f.reset();total()}else throw 0})
     .catch(function(){ok.textContent=T.f_fail+email+'.'}).finally(function(){btn.disabled=false});
   });
 })();

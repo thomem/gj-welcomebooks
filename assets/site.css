@@ -118,3 +118,7 @@ footer p a{margin-left:12px}
 .prose .dl .btn-navy{color:#fff}.prose .dl .btn-line{color:var(--navy)}.prose .dl .btn{text-decoration:none}
 .mod h1{max-width:none;text-wrap:wrap;font-size:clamp(34px,4.1vw,52px)}.mod .lead{margin-top:20px}
 .mod+.zig+.post .tbl table{min-width:0}
+
+/* total dans le formulaire */
+.ftot{background:var(--cream);border-left:6px solid var(--terra);padding:14px 18px}.ftot p{font-weight:700;color:var(--navy)}.ftot small{display:block;margin-top:4px;color:var(--muted)}
+#devis .row:has(#f-offre){grid-template-columns:1fr}#devis select{padding-left:10px;text-overflow:ellipsis}
