@@ -165,7 +165,7 @@
      "name": "E se un'informazione cambia?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "È il ruolo dell'aggiornamento annuale a 30 €: ogni anno aggiorno il vostro libretto, sia la versione da stampare sia quella per smartphone."
+      "text": "Il primo anno tutte le modifiche della versione smartphone sono gratis: mi scrivete e aggiorno. Dopo, o per il libretto da stampare, un aggiornamento costa 30 €."
      }
     }
    ]
@@ -370,6 +370,11 @@ footer .palms{padding-bottom:30px}
 .legend{margin-top:18px;font-size:13px;color:var(--on-dark-muted);text-align:center}
 
 /* styles régionaux */
+.prom{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px}
+.prom b{display:block;text-wrap:balance;font:500 23px/1.15 var(--display);color:var(--navy)}.prom p{margin:8px 0 0;font-size:15.5px;color:var(--muted)}
+.promo{padding-block:44px!important}
+@media (max-width:900px){.prom{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.prom{grid-template-columns:1fr;gap:20px}}
 .mods{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:22px}
 .mods li{grid-column:span 2;background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
 .mods li:nth-child(-n+4){grid-column:span 3}
@@ -514,6 +519,8 @@ footer .palms{padding-bottom:30px}
   </div>
 </section>
 <div class="zig" aria-hidden="true"></div>
+<section class="promo" aria-label="Cosa è compreso"><div class="wrap"><ul class="prom"><li><b>Hosting gratis per 4 anni</b><p>La versione smartphone resta online per 4 anni, senza costi in più.</p></li><li><b>Modifiche gratis per 1 anno</b><p>Un codice, un orario, un indirizzo: mi scrivete e aggiorno la versione smartphone.</p></li><li><b>Disegnato per casa vostra</b><p>I vostri colori, le vostre piastrelle, la vostra regione. Il libretto è fatto solo per voi.</p></li><li><b>Pensato da un host</b><p>Mi occupo di una casa vacanza. So cosa chiedono gli ospiti.</p></li></ul></div></section>
+<div class="zig" aria-hidden="true"></div>
 
 <section class="story" aria-labelledby="h-story">
   <div class="wrap split">
@@ -605,7 +612,7 @@ footer .palms{padding-bottom:30px}
         <p class="amount">299 €<small>per alloggio</small></p>
         <p class="what">Scrivo tutto io, avete carta e telefono.</p>
         
-        <ul><li>Tutto il libretto da stampare</li><li>Versione smartphone, fino a 4 lingue</li><li>Mappa degli indirizzi</li><li>Link e QR code</li></ul>
+        <ul><li>Tutto il libretto da stampare</li><li>Versione smartphone, fino a 4 lingue</li><li>Mappa degli indirizzi</li><li>Link e QR code</li><li>Hosting gratis per 4 anni</li><li>Modifiche gratis alla versione smartphone per 1 anno</li></ul>
         <a class="btn btn-navy" href="#contact" data-offre="1">Voglio entrambi</a>
       </article>
       <article class="price">
@@ -616,7 +623,7 @@ footer .palms{padding-bottom:30px}
         <a class="btn btn-navy" href="#contact" data-offre="2">Parliamone</a>
       </article>
     </div>
-    <div class="ptable"><div class="tbl"><table><thead><tr><th>Cosa prendete</th><th>La creazione</th><th>Poi, ogni anno</th></tr></thead><tbody><tr><td>Libretto in PDF, lo stampate voi</td><td>199 €</td><td data-l="Poi, ogni anno: ">0 €, o 30 € se volete un aggiornamento</td></tr><tr><td>Libretto in PDF + una copia stampata e spedita</td><td>229 €</td><td data-l="Poi, ogni anno: ">0 €, o 30 € se volete un aggiornamento</td></tr><tr><td>Libretto in PDF + versione smartphone</td><td>299 €</td><td data-l="Poi, ogni anno: ">30 €</td></tr><tr><td>Libretto in PDF + versione smartphone + una copia stampata e spedita</td><td>329 €</td><td data-l="Poi, ogni anno: ">30 €</td></tr><tr><td>Libretto digitale che compilate da soli, senza carta</td><td>49 €</td><td data-l="Poi, ogni anno: ">30 €</td></tr></tbody></table></div><p class="pnote">I 30 € all&#x27;anno tengono online la versione smartphone e comprendono un aggiornamento. Il primo anno è compreso nella creazione.</p><p class="pnote">Se smettete, il PDF resta vostro. Il link e il QR code smettono di funzionare.</p></div>
+    <div class="ptable"><div class="tbl"><table><thead><tr><th>Cosa prendete</th><th>La creazione</th><th>Poi, ogni anno</th></tr></thead><tbody><tr><td>Libretto in PDF, lo stampate voi</td><td>199 €</td><td data-l="Poi, ogni anno: ">0 €, o 30 € se volete un aggiornamento</td></tr><tr><td>Libretto in PDF + una copia stampata e spedita</td><td>229 €</td><td data-l="Poi, ogni anno: ">0 €, o 30 € se volete un aggiornamento</td></tr><tr><td>Libretto in PDF + versione smartphone</td><td>299 €</td><td data-l="Poi, ogni anno: ">0 € per 4 anni, poi 30 €</td></tr><tr><td>Libretto in PDF + versione smartphone + una copia stampata e spedita</td><td>329 €</td><td data-l="Poi, ogni anno: ">0 € per 4 anni, poi 30 €</td></tr><tr><td>Libretto digitale che compilate da soli, senza carta</td><td>49 €</td><td data-l="Poi, ogni anno: ">0 € per 4 anni, poi 30 €</td></tr></tbody></table></div><p class="pnote">L&#x27;hosting della versione smartphone è gratis per i 4 anni dopo l&#x27;acquisto. Tutte le sue modifiche sono gratis il primo anno. Poi un aggiornamento costa 30 €.</p><p class="pnote">Dopo 4 anni, 30 € all&#x27;anno tengono online la versione smartphone, con un aggiornamento compreso. Se smettete, il PDF resta vostro, ma il link e il QR code smettono di funzionare.</p></div>
     <div class="sub pp">
       <div><h3>Lo stampo e ve lo spedisco</h3></div>
       <p class="sub-p">Una copia su carta spessa, con copertina plastificata e rilegatura robusta, con pacco tracciato. In Francia e in Europa; altrove, chiedetemi il prezzo della spedizione.</p>
@@ -649,7 +656,7 @@ footer .palms{padding-bottom:30px}
 <section id="questions" aria-labelledby="h-q">
   <div class="wrap">
     <h2 id="h-q">Le vostre domande</h2>
-    <div class="faq"><details open><summary>Stampate voi il libretto?</summary><p>Sì, se volete: con 30 € in più stampo il libretto su carta spessa con copertina plastificata e ve lo spedisco con pacco tracciato. Potete anche ricevere solo il PDF in alta definizione e stamparlo dove preferite.</p></details><details><summary>In quali lingue?</summary><p>Il libretto stampato è scritto nella lingua dei vostri ospiti: italiano, inglese, francese, tedesco, spagnolo… Quello mostrato qui è in inglese. La versione smartphone può contenere più lingue.</p></details><details><summary>Lavorate solo in Sicilia?</summary><p>No. Tutto avviene a distanza: una videochiamata, qualche foto, i vostri indirizzi. Lavoro per case in Italia, in Francia e altrove.</p></details><details><summary>Cosa vi serve da me?</summary><p>Qualche foto della casa, le informazioni pratiche (Wi‑Fi, accesso, regole) e i vostri indirizzi preferiti. Il resto lo vediamo insieme durante la chiamata.</p></details><details><summary>Quanto tempo ci vuole?</summary><p>Di solito da una a due settimane, a seconda del numero di pagine e di lingue.</p></details><details><summary>E se un&#x27;informazione cambia?</summary><p>È il ruolo dell&#x27;aggiornamento annuale a 30 €: ogni anno aggiorno il vostro libretto, sia la versione da stampare sia quella per smartphone.</p></details></div>
+    <div class="faq"><details open><summary>Stampate voi il libretto?</summary><p>Sì, se volete: con 30 € in più stampo il libretto su carta spessa con copertina plastificata e ve lo spedisco con pacco tracciato. Potete anche ricevere solo il PDF in alta definizione e stamparlo dove preferite.</p></details><details><summary>In quali lingue?</summary><p>Il libretto stampato è scritto nella lingua dei vostri ospiti: italiano, inglese, francese, tedesco, spagnolo… Quello mostrato qui è in inglese. La versione smartphone può contenere più lingue.</p></details><details><summary>Lavorate solo in Sicilia?</summary><p>No. Tutto avviene a distanza: una videochiamata, qualche foto, i vostri indirizzi. Lavoro per case in Italia, in Francia e altrove.</p></details><details><summary>Cosa vi serve da me?</summary><p>Qualche foto della casa, le informazioni pratiche (Wi‑Fi, accesso, regole) e i vostri indirizzi preferiti. Il resto lo vediamo insieme durante la chiamata.</p></details><details><summary>Quanto tempo ci vuole?</summary><p>Di solito da una a due settimane, a seconda del numero di pagine e di lingue.</p></details><details><summary>E se un&#x27;informazione cambia?</summary><p>Il primo anno tutte le modifiche della versione smartphone sono gratis: mi scrivete e aggiorno. Dopo, o per il libretto da stampare, un aggiornamento costa 30 €.</p></details></div>
   </div>
 </section>
 
@@ -708,7 +715,7 @@ footer .palms{padding-bottom:30px}
   var sty=document.getElementById('f-style');
   try{var q=new URLSearchParams(location.search).get('offre');if(q!==null&&sel.options[+q])sel.selectedIndex=+q}catch(e){}
   document.querySelectorAll('[data-offre]').forEach(function(a){a.addEventListener('click',function(){sel.selectedIndex=+a.dataset.offre;total()})});
-  var P={"t": "Totale: {n} €, pagato una sola volta.", "y": "Totale: {n} €, primo anno online compreso. Poi 30 € all'anno per tenere la versione smartphone.", "m": "Prezzo su preventivo, secondo il numero di alloggi.", "u": "Da 199 € a 329 € per alloggio. Scegliamo insieme.", "s": "Inviare questo modulo non vi impegna a nulla."},prt=document.getElementById('f-print'),tot=document.getElementById('ftot');
+  var P={"t": "Totale: {n} €, pagato una sola volta.", "y": "Totale: {n} €, 4 anni online compresi per la versione smartphone. Poi 30 € all'anno per tenerla.", "m": "Prezzo su preventivo, secondo il numero di alloggi.", "u": "Da 199 € a 329 € per alloggio. Scegliamo insieme.", "s": "Inviare questo modulo non vi impegna a nulla."},prt=document.getElementById('f-print'),tot=document.getElementById('ftot');
   function total(){var i=sel.selectedIndex,n=(i==1?299:199)+(prt.checked?30:0);tot.textContent=(i==0?P.t:i==1?P.y:i==2?P.m:P.u).replace('{n}',n)}
   sel.addEventListener('change',total);prt.addEventListener('change',total);total();
   var strip=document.getElementById('strip');

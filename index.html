@@ -98,7 +98,7 @@
     {
      "@type": "Offer",
      "name": "Livret + version téléphone",
-     "description": "Livret imprimable et version téléphone multilingue avec carte",
+     "description": "Livret imprimable et version téléphone multilingue avec carte, 4 ans d'hébergement offerts",
      "price": "299",
      "priceCurrency": "EUR"
     },
@@ -112,7 +112,7 @@
     {
      "@type": "Offer",
      "name": "Le suivi annuel",
-     "description": "Suivi annuel : mise à jour du livret et hébergement de la version téléphone",
+     "description": "Après les 4 ans offerts : hébergement de la version téléphone et une mise à jour",
      "priceCurrency": "EUR",
      "priceSpecification": {
       "@type": "UnitPriceSpecification",
@@ -172,7 +172,7 @@
      "name": "Et si une info change ?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "C'est le rôle du suivi annuel à 30 € : chaque année, je mets votre livret à jour, la version à imprimer comme la version téléphone."
+      "text": "La première année, toutes les modifications de la version téléphone sont offertes : vous m'écrivez, je change. Ensuite, ou pour le livret à imprimer, une mise à jour coûte 30 €."
      }
     }
    ]
@@ -377,6 +377,11 @@ footer .palms{padding-bottom:30px}
 .legend{margin-top:18px;font-size:13px;color:var(--on-dark-muted);text-align:center}
 
 /* styles régionaux */
+.prom{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px}
+.prom b{display:block;text-wrap:balance;font:500 23px/1.15 var(--display);color:var(--navy)}.prom p{margin:8px 0 0;font-size:15.5px;color:var(--muted)}
+.promo{padding-block:44px!important}
+@media (max-width:900px){.prom{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.prom{grid-template-columns:1fr;gap:20px}}
 .mods{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:22px}
 .mods li{grid-column:span 2;background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
 .mods li:nth-child(-n+4){grid-column:span 3}
@@ -521,6 +526,8 @@ footer .palms{padding-bottom:30px}
   </div>
 </section>
 <div class="zig" aria-hidden="true"></div>
+<section class="promo" aria-label="Ce qui est compris"><div class="wrap"><ul class="prom"><li><b>Hébergement offert 4 ans</b><p>Votre version téléphone reste en ligne 4 ans, sans rien payer de plus.</p></li><li><b>Modifications offertes 1 an</b><p>Un code, un horaire, une adresse : vous m&#x27;écrivez, je change la version téléphone.</p></li><li><b>Dessiné pour votre maison</b><p>Vos couleurs, vos carreaux, votre région. Le livret n&#x27;est fait que pour vous.</p></li><li><b>Pensé par un hôte</b><p>Je m&#x27;occupe d&#x27;une maison de vacances. Je sais ce que les voyageurs demandent.</p></li></ul></div></section>
+<div class="zig" aria-hidden="true"></div>
 <section class="choix" aria-labelledby="h-ch"><div class="wrap">
   <h2 id="h-ch">Faites-le vous-même, ou laissez-moi faire</h2>
   <div class="chx">
@@ -620,7 +627,7 @@ footer .palms{padding-bottom:30px}
         <p class="amount">299 €<small>par logement</small></p>
         <p class="what">J&#x27;écris tout, vous avez le papier et le téléphone.</p>
         
-        <ul><li>Tout le livret à imprimer</li><li>Version téléphone, jusqu&#x27;à 4 langues</li><li>Carte des adresses</li><li>Lien et QR code</li></ul>
+        <ul><li>Tout le livret à imprimer</li><li>Version téléphone, jusqu&#x27;à 4 langues</li><li>Carte des adresses</li><li>Lien et QR code</li><li>Hébergement offert 4 ans</li><li>Modifications de la version téléphone offertes 1 an</li></ul>
         <a class="btn btn-navy" href="#contact" data-offre="1">Je veux les deux</a>
       </article>
       <article class="price">
@@ -631,7 +638,7 @@ footer .palms{padding-bottom:30px}
         <a class="btn btn-navy" href="#contact" data-offre="2">On en parle</a>
       </article>
     </div>
-    <div class="ptable"><div class="tbl"><table><thead><tr><th>Ce que vous prenez</th><th>La création</th><th>Ensuite, chaque année</th></tr></thead><tbody><tr><td>Livret en PDF, vous l&#x27;imprimez</td><td>199 €</td><td data-l="Ensuite, par an : ">0 €, ou 30 € si vous voulez une mise à jour</td></tr><tr><td>Livret en PDF + un exemplaire imprimé et envoyé</td><td>229 €</td><td data-l="Ensuite, par an : ">0 €, ou 30 € si vous voulez une mise à jour</td></tr><tr><td>Livret en PDF + version téléphone</td><td>299 €</td><td data-l="Ensuite, par an : ">30 €</td></tr><tr><td>Livret en PDF + version téléphone + un exemplaire imprimé et envoyé</td><td>329 €</td><td data-l="Ensuite, par an : ">30 €</td></tr><tr><td>Livret digital que vous remplissez vous-même, sans papier</td><td>49 €</td><td data-l="Ensuite, par an : ">30 €</td></tr></tbody></table></div><p class="pnote">Les 30 € par an gardent la version téléphone en ligne et comprennent une mise à jour. La première année est comprise dans la création.</p><p class="pnote">Si vous arrêtez, le PDF reste à vous. Le lien et le QR code cessent de marcher.</p></div>
+    <div class="ptable"><div class="tbl"><table><thead><tr><th>Ce que vous prenez</th><th>La création</th><th>Ensuite, chaque année</th></tr></thead><tbody><tr><td>Livret en PDF, vous l&#x27;imprimez</td><td>199 €</td><td data-l="Ensuite, par an : ">0 €, ou 30 € si vous voulez une mise à jour</td></tr><tr><td>Livret en PDF + un exemplaire imprimé et envoyé</td><td>229 €</td><td data-l="Ensuite, par an : ">0 €, ou 30 € si vous voulez une mise à jour</td></tr><tr><td>Livret en PDF + version téléphone</td><td>299 €</td><td data-l="Ensuite, par an : ">0 € pendant 4 ans, puis 30 €</td></tr><tr><td>Livret en PDF + version téléphone + un exemplaire imprimé et envoyé</td><td>329 €</td><td data-l="Ensuite, par an : ">0 € pendant 4 ans, puis 30 €</td></tr><tr><td>Livret digital que vous remplissez vous-même, sans papier</td><td>49 €</td><td data-l="Ensuite, par an : ">0 € pendant 4 ans, puis 30 €</td></tr></tbody></table></div><p class="pnote">L&#x27;hébergement de la version téléphone est offert pendant les 4 ans qui suivent l&#x27;achat. Toutes ses modifications sont offertes la première année. Ensuite, une mise à jour coûte 30 €.</p><p class="pnote">Après 4 ans, 30 € par an gardent la version téléphone en ligne, avec une mise à jour comprise. Si vous arrêtez, le PDF reste à vous, mais le lien et le QR code cessent de marcher.</p></div>
     <div class="sub pp">
       <div><h3>Je l&#x27;imprime et je vous l&#x27;envoie</h3></div>
       <p class="sub-p">Un exemplaire sur papier épais, avec une couverture pelliculée et une reliure solide, en colis suivi. En France et en Europe ; ailleurs, demandez-moi le prix de l&#x27;envoi.</p>
@@ -664,7 +671,7 @@ footer .palms{padding-bottom:30px}
 <section id="questions" aria-labelledby="h-q">
   <div class="wrap">
     <h2 id="h-q">Vos questions</h2>
-    <div class="faq"><details open><summary>Est-ce que vous imprimez le livret ?</summary><p>Oui, si vous le souhaitez : pour 30 € de plus, j&#x27;imprime le livret sur un papier épais avec une couverture pelliculée et je vous l&#x27;envoie par colis suivi. Vous pouvez aussi recevoir seulement le PDF haute définition et l&#x27;imprimer où vous voulez.</p></details><details><summary>Dans quelles langues ?</summary><p>Le livret imprimé est écrit dans la langue de vos voyageurs : français, anglais, italien, allemand, espagnol… Celui présenté ici est en anglais. La version téléphone peut réunir plusieurs langues.</p></details><details><summary>Vous travaillez seulement en Sicile ?</summary><p>Non. Tout se fait à distance : un appel en visio, des photos, vos adresses. Je travaille pour des logements en France, en Italie et ailleurs.</p></details><details><summary>De quoi avez-vous besoin de ma part ?</summary><p>Quelques photos du logement, les infos pratiques (Wi‑Fi, accès, règles) et vos adresses préférées. On fait le reste ensemble pendant l&#x27;appel.</p></details><details><summary>Combien de temps ça prend ?</summary><p>En général une à deux semaines, selon le nombre de pages et de langues.</p></details><details><summary>Et si une info change ?</summary><p>C&#x27;est le rôle du suivi annuel à 30 € : chaque année, je mets votre livret à jour, la version à imprimer comme la version téléphone.</p></details></div>
+    <div class="faq"><details open><summary>Est-ce que vous imprimez le livret ?</summary><p>Oui, si vous le souhaitez : pour 30 € de plus, j&#x27;imprime le livret sur un papier épais avec une couverture pelliculée et je vous l&#x27;envoie par colis suivi. Vous pouvez aussi recevoir seulement le PDF haute définition et l&#x27;imprimer où vous voulez.</p></details><details><summary>Dans quelles langues ?</summary><p>Le livret imprimé est écrit dans la langue de vos voyageurs : français, anglais, italien, allemand, espagnol… Celui présenté ici est en anglais. La version téléphone peut réunir plusieurs langues.</p></details><details><summary>Vous travaillez seulement en Sicile ?</summary><p>Non. Tout se fait à distance : un appel en visio, des photos, vos adresses. Je travaille pour des logements en France, en Italie et ailleurs.</p></details><details><summary>De quoi avez-vous besoin de ma part ?</summary><p>Quelques photos du logement, les infos pratiques (Wi‑Fi, accès, règles) et vos adresses préférées. On fait le reste ensemble pendant l&#x27;appel.</p></details><details><summary>Combien de temps ça prend ?</summary><p>En général une à deux semaines, selon le nombre de pages et de langues.</p></details><details><summary>Et si une info change ?</summary><p>La première année, toutes les modifications de la version téléphone sont offertes : vous m&#x27;écrivez, je change. Ensuite, ou pour le livret à imprimer, une mise à jour coûte 30 €.</p></details></div>
   </div>
 </section>
 
@@ -723,7 +730,7 @@ footer .palms{padding-bottom:30px}
   var sty=document.getElementById('f-style');
   try{var q=new URLSearchParams(location.search).get('offre');if(q!==null&&sel.options[+q])sel.selectedIndex=+q}catch(e){}
   document.querySelectorAll('[data-offre]').forEach(function(a){a.addEventListener('click',function(){sel.selectedIndex=+a.dataset.offre;total()})});
-  var P={"t": "Total : {n} €, payé une seule fois.", "y": "Total : {n} €, première année en ligne comprise. Ensuite 30 € par an pour garder la version téléphone.", "m": "Prix sur devis, selon le nombre de logements.", "u": "De 199 € à 329 € par logement. On choisit ensemble.", "s": "Envoyer ce formulaire ne vous engage à rien."},prt=document.getElementById('f-print'),tot=document.getElementById('ftot');
+  var P={"t": "Total : {n} €, payé une seule fois.", "y": "Total : {n} €, 4 ans en ligne offerts pour la version téléphone. Ensuite 30 € par an pour la garder.", "m": "Prix sur devis, selon le nombre de logements.", "u": "De 199 € à 329 € par logement. On choisit ensemble.", "s": "Envoyer ce formulaire ne vous engage à rien."},prt=document.getElementById('f-print'),tot=document.getElementById('ftot');
   function total(){var i=sel.selectedIndex,n=(i==1?299:199)+(prt.checked?30:0);tot.textContent=(i==0?P.t:i==1?P.y:i==2?P.m:P.u).replace('{n}',n)}
   sel.addEventListener('change',total);prt.addEventListener('change',total);total();
   var strip=document.getElementById('strip');

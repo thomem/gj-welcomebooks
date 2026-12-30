@@ -165,7 +165,7 @@
      "name": "What if something changes?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "That's what the €30 yearly update is for: every year I refresh your book, both the printable version and the phone version."
+      "text": "For the first year, all changes to the phone version are free: email me and I update it. After that, or for the printable book, an update costs €30."
      }
     }
    ]
@@ -370,6 +370,11 @@ footer .palms{padding-bottom:30px}
 .legend{margin-top:18px;font-size:13px;color:var(--on-dark-muted);text-align:center}
 
 /* styles régionaux */
+.prom{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px}
+.prom b{display:block;text-wrap:balance;font:500 23px/1.15 var(--display);color:var(--navy)}.prom p{margin:8px 0 0;font-size:15.5px;color:var(--muted)}
+.promo{padding-block:44px!important}
+@media (max-width:900px){.prom{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.prom{grid-template-columns:1fr;gap:20px}}
 .mods{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:22px}
 .mods li{grid-column:span 2;background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
 .mods li:nth-child(-n+4){grid-column:span 3}
@@ -514,6 +519,8 @@ footer .palms{padding-bottom:30px}
   </div>
 </section>
 <div class="zig" aria-hidden="true"></div>
+<section class="promo" aria-label="What is included"><div class="wrap"><ul class="prom"><li><b>4 years of free hosting</b><p>Your phone version stays online for 4 years at no extra cost.</p></li><li><b>1 year of free changes</b><p>A code, a time, an address: email me and I update the phone version.</p></li><li><b>Designed for your house</b><p>Your colours, your tiles, your region. The book is made only for you.</p></li><li><b>Made by a host</b><p>I look after a holiday home. I know what guests ask.</p></li></ul></div></section>
+<div class="zig" aria-hidden="true"></div>
 
 <section class="story" aria-labelledby="h-story">
   <div class="wrap split">
@@ -605,7 +612,7 @@ footer .palms{padding-bottom:30px}
         <p class="amount">€299<small>per property</small></p>
         <p class="what">I write everything, you get paper and phone.</p>
         
-        <ul><li>Everything in the printable book</li><li>Phone version, up to 4 languages</li><li>Map of addresses</li><li>Link and QR code</li></ul>
+        <ul><li>Everything in the printable book</li><li>Phone version, up to 4 languages</li><li>Map of addresses</li><li>Link and QR code</li><li>4 years of free hosting</li><li>1 year of free changes to the phone version</li></ul>
         <a class="btn btn-navy" href="#contact" data-offre="1">I want both</a>
       </article>
       <article class="price">
@@ -616,7 +623,7 @@ footer .palms{padding-bottom:30px}
         <a class="btn btn-navy" href="#contact" data-offre="2">Let&#x27;s talk</a>
       </article>
     </div>
-    <div class="ptable"><div class="tbl"><table><thead><tr><th>What you take</th><th>The design</th><th>Then, each year</th></tr></thead><tbody><tr><td>PDF book, you print it</td><td>€199</td><td data-l="Then, each year: ">€0, or €30 if you want an update</td></tr><tr><td>PDF book + one copy printed and shipped</td><td>€229</td><td data-l="Then, each year: ">€0, or €30 if you want an update</td></tr><tr><td>PDF book + phone version</td><td>€299</td><td data-l="Then, each year: ">€30</td></tr><tr><td>PDF book + phone version + one copy printed and shipped</td><td>€329</td><td data-l="Then, each year: ">€30</td></tr><tr><td>Digital book you fill in yourself, no paper</td><td>€49</td><td data-l="Then, each year: ">€30</td></tr></tbody></table></div><p class="pnote">The €30 a year keeps the phone version online and includes one update. The first year is included in the design.</p><p class="pnote">If you stop, the PDF is still yours. The link and QR code stop working.</p></div>
+    <div class="ptable"><div class="tbl"><table><thead><tr><th>What you take</th><th>The design</th><th>Then, each year</th></tr></thead><tbody><tr><td>PDF book, you print it</td><td>€199</td><td data-l="Then, each year: ">€0, or €30 if you want an update</td></tr><tr><td>PDF book + one copy printed and shipped</td><td>€229</td><td data-l="Then, each year: ">€0, or €30 if you want an update</td></tr><tr><td>PDF book + phone version</td><td>€299</td><td data-l="Then, each year: ">€0 for 4 years, then €30</td></tr><tr><td>PDF book + phone version + one copy printed and shipped</td><td>€329</td><td data-l="Then, each year: ">€0 for 4 years, then €30</td></tr><tr><td>Digital book you fill in yourself, no paper</td><td>€49</td><td data-l="Then, each year: ">€0 for 4 years, then €30</td></tr></tbody></table></div><p class="pnote">Hosting for the phone version is free for 4 years after you buy. All changes to it are free for the first year. After that, an update costs €30.</p><p class="pnote">After 4 years, €30 a year keeps the phone version online, with one update included. If you stop, the PDF is still yours, but the link and QR code stop working.</p></div>
     <div class="sub pp">
       <div><h3>I print it and ship it to you</h3></div>
       <p class="sub-p">One copy on thick paper, with a laminated cover and sturdy binding, by tracked parcel. In France and Europe; elsewhere, ask me for the shipping price.</p>
@@ -649,7 +656,7 @@ footer .palms{padding-bottom:30px}
 <section id="questions" aria-labelledby="h-q">
   <div class="wrap">
     <h2 id="h-q">Your questions</h2>
-    <div class="faq"><details open><summary>Do you print the book?</summary><p>Yes, if you like: for €30 more I print the book on thick paper with a laminated cover and send it to you by tracked parcel. You can also just get the high-resolution PDF and print it wherever you want.</p></details><details><summary>Which languages?</summary><p>The printed book is written in your guests&#x27; language: English, French, Italian, German, Spanish… The one shown here is in English. The phone version can hold several languages.</p></details><details><summary>Do you only work in Sicily?</summary><p>No. Everything happens remotely: a video call, photos, your addresses. I work with properties in France, Italy and anywhere else.</p></details><details><summary>What do you need from me?</summary><p>A few photos of the place, the practical info (Wi‑Fi, access, rules) and your favourite addresses. We go through the rest together on the call.</p></details><details><summary>How long does it take?</summary><p>Usually one to two weeks, depending on the number of pages and languages.</p></details><details><summary>What if something changes?</summary><p>That&#x27;s what the €30 yearly update is for: every year I refresh your book, both the printable version and the phone version.</p></details></div>
+    <div class="faq"><details open><summary>Do you print the book?</summary><p>Yes, if you like: for €30 more I print the book on thick paper with a laminated cover and send it to you by tracked parcel. You can also just get the high-resolution PDF and print it wherever you want.</p></details><details><summary>Which languages?</summary><p>The printed book is written in your guests&#x27; language: English, French, Italian, German, Spanish… The one shown here is in English. The phone version can hold several languages.</p></details><details><summary>Do you only work in Sicily?</summary><p>No. Everything happens remotely: a video call, photos, your addresses. I work with properties in France, Italy and anywhere else.</p></details><details><summary>What do you need from me?</summary><p>A few photos of the place, the practical info (Wi‑Fi, access, rules) and your favourite addresses. We go through the rest together on the call.</p></details><details><summary>How long does it take?</summary><p>Usually one to two weeks, depending on the number of pages and languages.</p></details><details><summary>What if something changes?</summary><p>For the first year, all changes to the phone version are free: email me and I update it. After that, or for the printable book, an update costs €30.</p></details></div>
   </div>
 </section>
 
@@ -708,7 +715,7 @@ footer .palms{padding-bottom:30px}
   var sty=document.getElementById('f-style');
   try{var q=new URLSearchParams(location.search).get('offre');if(q!==null&&sel.options[+q])sel.selectedIndex=+q}catch(e){}
   document.querySelectorAll('[data-offre]').forEach(function(a){a.addEventListener('click',function(){sel.selectedIndex=+a.dataset.offre;total()})});
-  var P={"t": "Total: €{n}, paid once.", "y": "Total: €{n}, first year online included. Then €30 a year to keep the phone version.", "m": "Price on quote, depending on the number of properties.", "u": "From €199 to €329 per property. We choose together.", "s": "Sending this form commits you to nothing."},prt=document.getElementById('f-print'),tot=document.getElementById('ftot');
+  var P={"t": "Total: €{n}, paid once.", "y": "Total: €{n}, 4 years online included for the phone version. Then €30 a year to keep it.", "m": "Price on quote, depending on the number of properties.", "u": "From €199 to €329 per property. We choose together.", "s": "Sending this form commits you to nothing."},prt=document.getElementById('f-print'),tot=document.getElementById('ftot');
   function total(){var i=sel.selectedIndex,n=(i==1?299:199)+(prt.checked?30:0);tot.textContent=(i==0?P.t:i==1?P.y:i==2?P.m:P.u).replace('{n}',n)}
   sel.addEventListener('change',total);prt.addEventListener('change',total);total();
   var strip=document.getElementById('strip');
