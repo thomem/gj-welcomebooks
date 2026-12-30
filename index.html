@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Livret d&#x27;accueil à imprimer pour location Airbnb | GJ Welcome Books</title>
+<title>Livret d&#x27;accueil à imprimer pour Airbnb | L&#x27;atelier du livret d&#x27;accueil</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Livret d&#x27;accueil sur mesure pour location Airbnb : textes, illustrations et mise en page, livré prêt à imprimer. Version téléphone multilingue en option.">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -35,9 +35,17 @@
  "@context": "https://schema.org",
  "@graph": [
   {
+   "@type": "WebSite",
+   "@id": "https://latelierdulivret.fr/#site",
+   "url": "https://latelierdulivret.fr/",
+   "name": "L'atelier du livret d'accueil",
+   "alternateName": ["GJ Welcome Books", "latelierdulivret.fr"]
+  },
+  {
    "@type": "ProfessionalService",
    "@id": "https://latelierdulivret.fr/#gj",
    "name": "GJ Welcome Books",
+   "alternateName": "L'atelier du livret d'accueil",
    "description": "Livret d'accueil sur mesure pour location Airbnb : textes, illustrations et mise en page, livré prêt à imprimer. Version téléphone multilingue en option.",
    "url": "https://latelierdulivret.fr/",
    "image": "https://latelierdulivret.fr/img/og-welcome-book.jpg",
@@ -64,7 +72,7 @@
    "@type": "WebPage",
    "@id": "https://latelierdulivret.fr/#page",
    "url": "https://latelierdulivret.fr/",
-   "name": "Livret d'accueil à imprimer pour location Airbnb | GJ Welcome Books",
+   "name": "Livret d'accueil à imprimer pour Airbnb | L'atelier du livret d'accueil",
    "inLanguage": "fr",
    "about": {
     "@id": "https://latelierdulivret.fr/#gj"
@@ -219,6 +227,8 @@ h3{font-size:26px;line-height:1.15}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
 .brand{font:500 25px/1 var(--display);color:var(--navy);text-decoration:none;white-space:nowrap}
 .brand i{color:var(--terra)}
+.brand small{display:block;margin-top:5px;font:500 12.5px/1 var(--body);color:var(--muted)}
+footer .brand small{color:var(--on-dark-muted)}
 .nav{display:flex;align-items:center;gap:24px}
 .nav a{font:500 15px/1 var(--body);text-decoration:none}
 .nav a:hover{color:var(--terra-ink)}
@@ -367,6 +377,17 @@ footer .palms{padding-bottom:30px}
 .legend{margin-top:18px;font-size:13px;color:var(--on-dark-muted);text-align:center}
 
 /* styles régionaux */
+.mods{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:22px}
+.mods li{grid-column:span 2;background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.mods li:nth-child(-n+2){grid-column:span 3}
+.mods a{display:block;cursor:zoom-in}.mods img{display:block;width:100%;height:auto}
+.modp{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border-block:1px solid var(--line)}
+.mods h3{font-size:24px}.modt{padding:18px 20px 22px}.modt p{margin:6px 0 0;color:var(--muted);font-size:15px}
+.modd{border:0;padding:0;background:transparent;width:min(94vw,1200px);max-width:none;max-height:94vh}
+.modd::backdrop{background:rgba(15,39,66,.86)}.modd img{display:block;width:100%;height:auto;max-height:84vh;object-fit:contain}
+.modd button{display:block;margin:14px auto 0;font:700 15px/1 var(--body);background:var(--ochre);color:var(--navy-deep);border:0;border-radius:999px;padding:13px 22px;cursor:pointer}
+@media (max-width:900px){.mods li,.mods li:nth-child(-n+2){grid-column:span 3}.mods li:last-child{grid-column:span 6}}
+@media (max-width:620px){.mods li,.mods li:nth-child(-n+2),.mods li:last-child{grid-column:span 6}}
 .stgrid{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
 .stc{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
 .stimg{background:var(--sand);aspect-ratio:1400/1000}.stimg img{width:100%;height:100%;object-fit:cover}
@@ -474,12 +495,12 @@ footer .palms{padding-bottom:30px}
 <body>
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#top">GJ <i>Welcome Books</i></a>
+    <a class="brand" href="#top">GJ <i>Welcome Books</i><small>L&#x27;atelier du livret d&#x27;accueil</small></a>
     <nav class="nav" aria-label="Menu">
       <a class="nm" href="livret-d-accueil-airbnb/">Modèle gratuit</a>
       <a href="#livret">Le livret</a>
       <a href="#telephone">Version téléphone</a>
-      <a href="#styles">Styles</a>
+      <a href="#modeles">Modèles</a>
       <a href="#prix">Prix</a>
       <a href="blog/">Conseils</a>
       <a href="creer-livret-accueil-digital/">Créer le mien</a>
@@ -522,7 +543,7 @@ footer .palms{padding-bottom:30px}
   <div class="wrap split">
     <div class="text">
       <h2 id="h-story">Je m&#x27;appelle Gustave</h2>
-      <p>Je m&#x27;occupe d&#x27;une maison de vacances en Sicile. Son livret d&#x27;accueil était à refaire, alors j&#x27;ai repris les textes, les dessins et la mise en page.</p><p>Il répond à ce que je cherche en arrivant quelque part : le code Wi‑Fi, le jour des poubelles, la plage où aller quand il y a du vent.</p><p>Je fais maintenant la même chose pour d&#x27;autres maisons.</p>
+      <p>Je m&#x27;occupe d&#x27;une maison de vacances en Sicile. Son livret d&#x27;accueil était à refaire, alors j&#x27;ai repris les textes, les dessins et la mise en page.</p><p>Il répond à ce que je cherche en arrivant quelque part : le code Wi‑Fi, le jour des poubelles, la plage où aller quand il y a du vent.</p><p>J&#x27;ai créé GJ Welcome Books, l&#x27;atelier du livret d&#x27;accueil, pour faire la même chose pour d&#x27;autres maisons.</p>
     </div>
     <img class="leo" src="img/leopard.webp" width="597" height="480" loading="lazy" alt="">
   </div>
@@ -543,6 +564,17 @@ footer .palms{padding-bottom:30px}
   </div>
 </section>
 <div class="zig on-sand" aria-hidden="true"></div>
+
+<section id="modeles" aria-labelledby="h-mod">
+  <div class="wrap">
+    <div class="text"><h2 id="h-mod">Voici quelques modèles que nous avons pu réaliser</h2><p class="muted">Cinq livrets, cinq styles. Les noms, les adresses et les numéros sont inventés.</p></div>
+    <ul class="mods"><li><a href="img/modeles/plaque-1.webp" title="Voir en grand"><img src="img/modeles/plaque-1.webp" width="1400" height="986" loading="lazy" alt="Plaque émaillée : couverture"></a><div class="modp"><a href="img/modeles/plaque-2.webp" title="Voir en grand"><img src="img/modeles/plaque-2-p.webp" width="560" height="394" loading="lazy" alt="Plaque émaillée : page intérieure"></a><a href="img/modeles/plaque-3.webp" title="Voir en grand"><img src="img/modeles/plaque-3-p.webp" width="560" height="394" loading="lazy" alt="Plaque émaillée : page intérieure"></a></div><div class="modt"><h3>Plaque émaillée</h3><p>Bleu et vert, comme les plaques de rue. Pour une maison de village.</p></div></li><li><a href="img/modeles/tommettes-1.webp" title="Voir en grand"><img src="img/modeles/tommettes-1.webp" width="1400" height="986" loading="lazy" alt="Tommettes : couverture"></a><div class="modp"><a href="img/modeles/tommettes-2.webp" title="Voir en grand"><img src="img/modeles/tommettes-2-p.webp" width="560" height="394" loading="lazy" alt="Tommettes : page intérieure"></a><a href="img/modeles/tommettes-3.webp" title="Voir en grand"><img src="img/modeles/tommettes-3-p.webp" width="560" height="394" loading="lazy" alt="Tommettes : page intérieure"></a></div><div class="modt"><h3>Tommettes</h3><p>Des carreaux de terre cuite. Pour un mas ou une maison du Sud.</p></div></li><li><a href="img/modeles/torchon-1.webp" title="Voir en grand"><img src="img/modeles/torchon-1.webp" width="1400" height="986" loading="lazy" alt="Torchon : couverture"></a><div class="modp"><a href="img/modeles/torchon-2.webp" title="Voir en grand"><img src="img/modeles/torchon-2-p.webp" width="560" height="394" loading="lazy" alt="Torchon : page intérieure"></a><a href="img/modeles/torchon-3.webp" title="Voir en grand"><img src="img/modeles/torchon-3-p.webp" width="560" height="394" loading="lazy" alt="Torchon : page intérieure"></a></div><div class="modt"><h3>Torchon</h3><p>Le rouge du linge de maison et un «&nbsp;Bienvenue&nbsp;» au point de croix.</p></div></li><li><a href="img/modeles/etiquette-1.webp" title="Voir en grand"><img src="img/modeles/etiquette-1.webp" width="1400" height="986" loading="lazy" alt="Étiquette : couverture"></a><div class="modp"><a href="img/modeles/etiquette-2.webp" title="Voir en grand"><img src="img/modeles/etiquette-2-p.webp" width="560" height="394" loading="lazy" alt="Étiquette : page intérieure"></a><a href="img/modeles/etiquette-3.webp" title="Voir en grand"><img src="img/modeles/etiquette-3-p.webp" width="560" height="394" loading="lazy" alt="Étiquette : page intérieure"></a></div><div class="modt"><h3>Étiquette</h3><p>Vert foncé et blanc, très sobre. Pour un appartement ou une chambre d&#x27;hôtes.</p></div></li><li><a href="img/modeles/bordeaux-1.webp" title="Voir en grand"><img src="img/modeles/bordeaux-1.webp" width="1400" height="986" loading="lazy" alt="Bordeaux : couverture"></a><div class="modp"><a href="img/modeles/bordeaux-2.webp" title="Voir en grand"><img src="img/modeles/bordeaux-2-p.webp" width="560" height="394" loading="lazy" alt="Bordeaux : page intérieure"></a><a href="img/modeles/bordeaux-3.webp" title="Voir en grand"><img src="img/modeles/bordeaux-3-p.webp" width="560" height="394" loading="lazy" alt="Bordeaux : page intérieure"></a></div><div class="modt"><h3>Bordeaux</h3><p>De grandes lettres et beaucoup de blanc. Pour un studio en ville.</p></div></li></ul>
+    <p style="margin-top:28px"><a class="btn btn-navy" href="#contact">Un livret comme ça chez moi</a></p>
+  </div>
+  <dialog class="modd" id="modd" aria-label="Voici quelques modèles que nous avons pu réaliser"><img alt=""><button type="button">Fermer</button></dialog>
+  <script>(function(){var d=document.getElementById('modd');if(!d.showModal)return;var i=d.querySelector('img');document.querySelectorAll('.mods a').forEach(function(a){a.addEventListener('click',function(e){if(e.metaKey||e.ctrlKey)return;e.preventDefault();i.src=a.href;i.alt=a.querySelector('img').alt;d.showModal()})});d.addEventListener('click',function(){d.close()})})()</script>
+</section>
+<div class="zig" aria-hidden="true"></div>
 
 <section id="styles" aria-labelledby="h-st">
   <div class="wrap">
@@ -689,7 +721,7 @@ footer .palms{padding-bottom:30px}
 <footer>
   <div class="zig" aria-hidden="true"></div>
   <div class="wrap">
-    <a class="brand" href="#top">GJ <i>Welcome Books</i></a>
+    <a class="brand" href="#top"><span>L&#x27;atelier <i>du livret d&#x27;accueil</i></span><small>par GJ Welcome Books</small></a>
     <span class="langs" style="border-color:rgba(251,247,240,.25)"><a class="l" style="color:var(--on-dark-muted)" href="./" hreflang="fr" lang="fr" aria-current="page" title="Français">FR</a><a class="l" style="color:var(--on-dark-muted)" href="en/" hreflang="en" lang="en" title="English">EN</a><a class="l" style="color:var(--on-dark-muted)" href="it/" hreflang="it" lang="it" title="Italiano">IT</a></span>
     <p>Livrets d&#x27;accueil à imprimer. Gustave, 2026. <a href="livret-d-accueil-airbnb/">Modèle gratuit</a> <a href="mentions-legales/">Mentions légales</a></p>
   </div>

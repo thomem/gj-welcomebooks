@@ -38,6 +38,7 @@
    "@type": "ProfessionalService",
    "@id": "https://latelierdulivret.fr/#gj",
    "name": "GJ Welcome Books",
+   "alternateName": "L'atelier du livret d'accueil",
    "description": "Welcome book su misura per casa vacanza e Airbnb: testi, illustrazioni e impaginazione, pronto da stampare. Versione smartphone multilingue su richiesta.",
    "url": "https://latelierdulivret.fr/it/",
    "image": "https://latelierdulivret.fr/img/og-welcome-book.jpg",
@@ -219,6 +220,8 @@ h3{font-size:26px;line-height:1.15}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
 .brand{font:500 25px/1 var(--display);color:var(--navy);text-decoration:none;white-space:nowrap}
 .brand i{color:var(--terra)}
+.brand small{display:block;margin-top:5px;font:500 12.5px/1 var(--body);color:var(--muted)}
+footer .brand small{color:var(--on-dark-muted)}
 .nav{display:flex;align-items:center;gap:24px}
 .nav a{font:500 15px/1 var(--body);text-decoration:none}
 .nav a:hover{color:var(--terra-ink)}
@@ -367,6 +370,17 @@ footer .palms{padding-bottom:30px}
 .legend{margin-top:18px;font-size:13px;color:var(--on-dark-muted);text-align:center}
 
 /* styles régionaux */
+.mods{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:22px}
+.mods li{grid-column:span 2;background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.mods li:nth-child(-n+2){grid-column:span 3}
+.mods a{display:block;cursor:zoom-in}.mods img{display:block;width:100%;height:auto}
+.modp{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border-block:1px solid var(--line)}
+.mods h3{font-size:24px}.modt{padding:18px 20px 22px}.modt p{margin:6px 0 0;color:var(--muted);font-size:15px}
+.modd{border:0;padding:0;background:transparent;width:min(94vw,1200px);max-width:none;max-height:94vh}
+.modd::backdrop{background:rgba(15,39,66,.86)}.modd img{display:block;width:100%;height:auto;max-height:84vh;object-fit:contain}
+.modd button{display:block;margin:14px auto 0;font:700 15px/1 var(--body);background:var(--ochre);color:var(--navy-deep);border:0;border-radius:999px;padding:13px 22px;cursor:pointer}
+@media (max-width:900px){.mods li,.mods li:nth-child(-n+2){grid-column:span 3}.mods li:last-child{grid-column:span 6}}
+@media (max-width:620px){.mods li,.mods li:nth-child(-n+2),.mods li:last-child{grid-column:span 6}}
 .stgrid{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
 .stc{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
 .stimg{background:var(--sand);aspect-ratio:1400/1000}.stimg img{width:100%;height:100%;object-fit:cover}
@@ -474,11 +488,11 @@ footer .palms{padding-bottom:30px}
 <body>
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#top">GJ <i>Welcome Books</i></a>
+    <a class="brand" href="#top">GJ <i>Welcome Books</i><small lang="fr">L&#x27;atelier du livret d&#x27;accueil</small></a>
     <nav class="nav" aria-label="Menu">
       <a href="#livret">Il libretto</a>
       <a href="#telephone">Versione smartphone</a>
-      <a href="#styles">Stili</a>
+      <a href="#modeles">Modelli</a>
       <a href="#prix">Prezzi</a>
       <a href="../it/blog/">Consigli</a>
       <a href="../it/crea-welcome-book-digitale/">Crea il mio</a>
@@ -514,7 +528,7 @@ footer .palms{padding-bottom:30px}
   <div class="wrap split">
     <div class="text">
       <h2 id="h-story">Mi chiamo Gustave</h2>
-      <p>Mi occupo di una casa vacanza in Sicilia. Il suo libretto di benvenuto era da rifare, così ho ripreso i testi, i disegni e l&#x27;impaginazione.</p><p>Risponde a quello che cerco quando arrivo in un posto: il codice Wi‑Fi, il giorno della spazzatura, la spiaggia dove andare quando c&#x27;è vento.</p><p>Adesso faccio lo stesso per altre case.</p>
+      <p>Mi occupo di una casa vacanza in Sicilia. Il suo libretto di benvenuto era da rifare, così ho ripreso i testi, i disegni e l&#x27;impaginazione.</p><p>Risponde a quello che cerco quando arrivo in un posto: il codice Wi‑Fi, il giorno della spazzatura, la spiaggia dove andare quando c&#x27;è vento.</p><p>Ho creato GJ Welcome Books, in francese <span lang="fr">L&#x27;atelier du livret d&#x27;accueil</span>, per fare lo stesso per altre case.</p>
     </div>
     <img class="leo" src="../img/leopard.webp" width="597" height="480" loading="lazy" alt="">
   </div>
@@ -535,6 +549,17 @@ footer .palms{padding-bottom:30px}
   </div>
 </section>
 <div class="zig on-sand" aria-hidden="true"></div>
+
+<section id="modeles" aria-labelledby="h-mod">
+  <div class="wrap">
+    <div class="text"><h2 id="h-mod">Alcuni modelli che abbiamo realizzato</h2><p class="muted">Cinque libretti, cinque stili. Sono in francese, con nomi, indirizzi e numeri inventati.</p></div>
+    <ul class="mods"><li><a href="../img/modeles/plaque-1.webp" title="Ingrandire"><img src="../img/modeles/plaque-1.webp" width="1400" height="986" loading="lazy" alt="Targa smaltata: copertina"></a><div class="modp"><a href="../img/modeles/plaque-2.webp" title="Ingrandire"><img src="../img/modeles/plaque-2-p.webp" width="560" height="394" loading="lazy" alt="Targa smaltata: pagina interna"></a><a href="../img/modeles/plaque-3.webp" title="Ingrandire"><img src="../img/modeles/plaque-3-p.webp" width="560" height="394" loading="lazy" alt="Targa smaltata: pagina interna"></a></div><div class="modt"><h3>Targa smaltata</h3><p>Blu e verde, come le targhe delle vie francesi. Per una casa di paese.</p></div></li><li><a href="../img/modeles/tommettes-1.webp" title="Ingrandire"><img src="../img/modeles/tommettes-1.webp" width="1400" height="986" loading="lazy" alt="Cotto: copertina"></a><div class="modp"><a href="../img/modeles/tommettes-2.webp" title="Ingrandire"><img src="../img/modeles/tommettes-2-p.webp" width="560" height="394" loading="lazy" alt="Cotto: pagina interna"></a><a href="../img/modeles/tommettes-3.webp" title="Ingrandire"><img src="../img/modeles/tommettes-3-p.webp" width="560" height="394" loading="lazy" alt="Cotto: pagina interna"></a></div><div class="modt"><h3>Cotto</h3><p>Piastrelle esagonali in terracotta. Per un casale o una casa del Sud.</p></div></li><li><a href="../img/modeles/torchon-1.webp" title="Ingrandire"><img src="../img/modeles/torchon-1.webp" width="1400" height="986" loading="lazy" alt="Strofinaccio: copertina"></a><div class="modp"><a href="../img/modeles/torchon-2.webp" title="Ingrandire"><img src="../img/modeles/torchon-2-p.webp" width="560" height="394" loading="lazy" alt="Strofinaccio: pagina interna"></a><a href="../img/modeles/torchon-3.webp" title="Ingrandire"><img src="../img/modeles/torchon-3-p.webp" width="560" height="394" loading="lazy" alt="Strofinaccio: pagina interna"></a></div><div class="modt"><h3>Strofinaccio</h3><p>Il rosso della biancheria di casa e un benvenuto a punto croce.</p></div></li><li><a href="../img/modeles/etiquette-1.webp" title="Ingrandire"><img src="../img/modeles/etiquette-1.webp" width="1400" height="986" loading="lazy" alt="Etichetta: copertina"></a><div class="modp"><a href="../img/modeles/etiquette-2.webp" title="Ingrandire"><img src="../img/modeles/etiquette-2-p.webp" width="560" height="394" loading="lazy" alt="Etichetta: pagina interna"></a><a href="../img/modeles/etiquette-3.webp" title="Ingrandire"><img src="../img/modeles/etiquette-3-p.webp" width="560" height="394" loading="lazy" alt="Etichetta: pagina interna"></a></div><div class="modt"><h3>Etichetta</h3><p>Verde scuro e bianco, molto sobrio. Per un appartamento o una camera.</p></div></li><li><a href="../img/modeles/bordeaux-1.webp" title="Ingrandire"><img src="../img/modeles/bordeaux-1.webp" width="1400" height="986" loading="lazy" alt="Bordeaux: copertina"></a><div class="modp"><a href="../img/modeles/bordeaux-2.webp" title="Ingrandire"><img src="../img/modeles/bordeaux-2-p.webp" width="560" height="394" loading="lazy" alt="Bordeaux: pagina interna"></a><a href="../img/modeles/bordeaux-3.webp" title="Ingrandire"><img src="../img/modeles/bordeaux-3-p.webp" width="560" height="394" loading="lazy" alt="Bordeaux: pagina interna"></a></div><div class="modt"><h3>Bordeaux</h3><p>Lettere grandi e tanto bianco. Per un monolocale in città.</p></div></li></ul>
+    <p style="margin-top:28px"><a class="btn btn-navy" href="#contact">Ne vorrei uno per casa mia</a></p>
+  </div>
+  <dialog class="modd" id="modd" aria-label="Alcuni modelli che abbiamo realizzato"><img alt=""><button type="button">Chiudi</button></dialog>
+  <script>(function(){var d=document.getElementById('modd');if(!d.showModal)return;var i=d.querySelector('img');document.querySelectorAll('.mods a').forEach(function(a){a.addEventListener('click',function(e){if(e.metaKey||e.ctrlKey)return;e.preventDefault();i.src=a.href;i.alt=a.querySelector('img').alt;d.showModal()})});d.addEventListener('click',function(){d.close()})})()</script>
+</section>
+<div class="zig" aria-hidden="true"></div>
 
 <section id="styles" aria-labelledby="h-st">
   <div class="wrap">
@@ -681,7 +706,7 @@ footer .palms{padding-bottom:30px}
 <footer>
   <div class="zig" aria-hidden="true"></div>
   <div class="wrap">
-    <a class="brand" href="#top">GJ <i>Welcome Books</i></a>
+    <a class="brand" href="#top"><span lang="fr">L&#x27;atelier <i>du livret d&#x27;accueil</i></span><small>di GJ Welcome Books</small></a>
     <span class="langs" style="border-color:rgba(251,247,240,.25)"><a class="l" style="color:var(--on-dark-muted)" href="../" hreflang="fr" lang="fr" title="Français">FR</a><a class="l" style="color:var(--on-dark-muted)" href="../en/" hreflang="en" lang="en" title="English">EN</a><a class="l" style="color:var(--on-dark-muted)" href="../it/" hreflang="it" lang="it" aria-current="page" title="Italiano">IT</a></span>
     <p>Welcome book da stampare. Gustave, 2026. <a href="../it/note-legali/">Note legali</a></p>
   </div>
