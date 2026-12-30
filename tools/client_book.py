@@ -7,7 +7,7 @@ import sys, os, json, re, html, secrets, unicodedata
 import qrcode
 from PIL import Image, ImageDraw, ImageFont
 
-DOMAIN = "https://thomem.github.io/gj-welcomebooks"
+DOMAIN = "https://latelierdulivret.fr"
 FONT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fonts")
 
 

@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://thomem.github.io/gj-welcomebooks/sitemap.xml
-Sitemap: https://thomem.github.io/gj-welcomebooks/plan-du-site.xml
+Sitemap: https://latelierdulivret.fr/sitemap.xml
+Sitemap: https://latelierdulivret.fr/plan-du-site.xml
