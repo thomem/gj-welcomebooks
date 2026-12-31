@@ -148,3 +148,4 @@ footer p a{margin-left:12px}
 @media (max-width:539px){.nav a.nm:not(.btn):not(.l){display:none}}
 @media (min-width:1001px) and (max-width:1200px){.top .nav{gap:11px}}
 @media (max-width:350px){.top .wrap{gap:5px;padding-inline:10px}.top .brand{gap:6px;font-size:13.5px}.top .brand img{width:48px;height:24px}}
+@media (min-width:421px) and (max-width:450px){.top .nav{gap:8px}.top .langs a{padding:6px 5px}}
