@@ -149,3 +149,15 @@ footer p a{margin-left:12px}
 @media (min-width:1001px) and (max-width:1200px){.top .nav{gap:11px}}
 @media (max-width:350px){.top .wrap{gap:5px;padding-inline:10px}.top .brand{gap:6px;font-size:13.5px}.top .brand img{width:48px;height:24px}}
 @media (min-width:421px) and (max-width:450px){.top .nav{gap:8px}.top .langs a{padding:6px 5px}}
+
+/* outils et comparaison */
+.h2b{margin-top:64px}
+.cmp{padding-block:0 96px}.tbs{overflow-x:auto;margin-top:28px;background:#fff;border-top:8px solid var(--terra)}
+.tbs table{border-collapse:collapse;width:100%;min-width:760px;font-size:16.5px;line-height:1.45}
+.tbs th,.tbs td{padding:15px 18px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.tbs thead th{font:400 20px/1.2 var(--display);color:var(--navy)}.tbs tbody th{font-weight:700;width:19%}
+.tbs tr>:last-child{background:var(--navy);color:var(--on-dark)!important;border-color:rgba(251,247,240,.2)}
+@media (max-width:760px){.cmp{padding-bottom:64px}
+.tbs{overflow:visible;background:none;border:0}.tbs table{min-width:0;display:block}.tbs thead{display:none}.tbs tbody,.tbs tr,.tbs td,.tbs tbody th{display:block;width:auto}
+.tbs tr{background:#fff;border-top:6px solid var(--terra);margin-bottom:16px}.tbs tbody th{font:400 20px/1.2 var(--display);color:var(--navy);padding:16px 16px 8px;border:0}.tbs td{padding:9px 16px;border-top:1px solid var(--line);border-bottom:0}
+.tbs td::before{display:block;font-weight:700;font-size:14px}.tbs td:nth-of-type(1)::before{content:"Modèle à remplir"}.tbs td:nth-of-type(2)::before{content:"Logiciel en ligne"}.tbs td:nth-of-type(3)::before{content:"Sur mesure, chez moi"}}

@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://latelierdulivret.fr/</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://latelierdulivret.fr/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://latelierdulivret.fr/en/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://latelierdulivret.fr/it/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://latelierdulivret.fr/blog/</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://latelierdulivret.fr/blog/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://latelierdulivret.fr/en/blog/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://latelierdulivret.fr/it/blog/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://latelierdulivret.fr/creer-livret-accueil-digital/</loc><lastmod>2026-12-27</lastmod></url>
@@ -15,7 +15,7 @@
 <url><loc>https://latelierdulivret.fr/blog/livret-d-accueil-location-bord-de-mer/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://latelierdulivret.fr/en/blog/welcome-book-beach-house-rental/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://latelierdulivret.fr/it/blog/welcome-book-casa-al-mare/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://latelierdulivret.fr/blog/que-mettre-dans-un-livret-d-accueil/</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://latelierdulivret.fr/blog/que-mettre-dans-un-livret-d-accueil/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://latelierdulivret.fr/en/blog/what-to-include-in-a-welcome-book/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://latelierdulivret.fr/it/blog/cosa-inserire-nel-welcome-book/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://latelierdulivret.fr/blog/livret-d-accueil-imprime-ou-digital/</loc><lastmod>2026-12-27</lastmod></url>
@@ -39,10 +39,10 @@
 <url><loc>https://latelierdulivret.fr/blog/livret-accueil-maison-de-vacances-sicile/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://latelierdulivret.fr/en/blog/welcome-book-holiday-home-sicily/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://latelierdulivret.fr/it/blog/welcome-book-casa-vacanza-sicilia/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://latelierdulivret.fr/livret-d-accueil-airbnb/</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://latelierdulivret.fr/livret-d-accueil-airbnb/</loc><lastmod>2026-12-31</lastmod></url>
   <url>
     <loc>https://latelierdulivret.fr/livret-d-accueil-gite/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://latelierdulivret.fr/blog/prix-livret-d-accueil-sur-mesure/</loc>
@@ -91,5 +91,13 @@
   <url>
     <loc>https://latelierdulivret.fr/blog/fiche-de-police-voyageurs-etrangers-gite/</loc>
     <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://latelierdulivret.fr/affiche-wifi-qr-code/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://latelierdulivret.fr/tester-livret-d-accueil/</loc>
+    <lastmod>2026-12-31</lastmod>
   </url>
 </urlset>

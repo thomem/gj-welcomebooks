@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://latelierdulivret.fr/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://latelierdulivret.fr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://latelierdulivret.fr/en/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://latelierdulivret.fr/it/"/>
@@ -62,7 +62,7 @@
   </url>
   <url>
     <loc>https://latelierdulivret.fr/blog/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://latelierdulivret.fr/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://latelierdulivret.fr/en/blog/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://latelierdulivret.fr/it/blog/"/>
@@ -134,7 +134,7 @@
   </url>
   <url>
     <loc>https://latelierdulivret.fr/blog/que-mettre-dans-un-livret-d-accueil/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://latelierdulivret.fr/blog/que-mettre-dans-un-livret-d-accueil/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://latelierdulivret.fr/en/blog/what-to-include-in-a-welcome-book/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://latelierdulivret.fr/it/blog/cosa-inserire-nel-welcome-book/"/>
@@ -326,11 +326,11 @@
   </url>
   <url>
     <loc>https://latelierdulivret.fr/livret-d-accueil-airbnb/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://latelierdulivret.fr/livret-d-accueil-gite/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://latelierdulivret.fr/blog/prix-livret-d-accueil-sur-mesure/</loc>
@@ -379,5 +379,13 @@
   <url>
     <loc>https://latelierdulivret.fr/blog/fiche-de-police-voyageurs-etrangers-gite/</loc>
     <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://latelierdulivret.fr/affiche-wifi-qr-code/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://latelierdulivret.fr/tester-livret-d-accueil/</loc>
+    <lastmod>2026-12-31</lastmod>
   </url>
 </urlset>
