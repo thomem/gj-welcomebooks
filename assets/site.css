@@ -133,3 +133,18 @@ footer p a{margin-left:12px}
 @media (max-width:760px){.chx{grid-template-columns:1fr}.cxi{height:210px}.choix{padding-block:48px 40px}}
 @media (min-width:421px) and (max-width:1080px){.nav a.nm:not(.btn):not(.l){display:inline}}
 @media (max-width:420px){.nav a.nm:not(.btn):not(.l){display:none}}
+
+/* logo */
+.brand{display:inline-flex;align-items:center;gap:12px}
+.brand img{display:block;width:80px;height:40px;flex:none}
+.brand>span{display:block}
+/* petit écran : le nom sur deux lignes, comme sur le logo complet */
+@media (max-width:700px),(min-width:1001px) and (max-width:1200px){
+  .brand{gap:9px}.brand img{width:64px;height:32px}
+  .top .brand{font-size:17px;line-height:.98}
+  .top .brand>span{width:min-content;white-space:normal}
+  .top .brand small{display:none}
+}
+@media (max-width:539px){.nav a.nm:not(.btn):not(.l){display:none}}
+@media (min-width:1001px) and (max-width:1200px){.top .nav{gap:11px}}
+@media (max-width:350px){.top .wrap{gap:5px;padding-inline:10px}.top .brand{gap:6px;font-size:13.5px}.top .brand img{width:48px;height:24px}}
