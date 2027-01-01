@@ -169,6 +169,8 @@ footer p a{margin-left:12px}
 .lgbar button{font:500 15px/1 var(--body);color:var(--on-dark);background:none;border:0;padding:8px 0;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
 .prose .rep{background:#fff;border:1px solid var(--line);border-top:6px solid var(--terra);border-radius:3px;padding:18px 22px}
 @media (max-width:420px){.top .brand small{display:none}.langs a{padding:6px 4px}}
-@media (max-width:389px){.top .wrap{gap:6px;padding-inline:10px}.top .nav{gap:5px}.top .langs{padding:1px}.top .langs a{padding:6px 3px;font-size:11.5px}.top .nav .btn{padding:10px 8px;font-size:12px}.top .brand{font-size:14px}.top .brand img{width:52px;height:auto}}
+@media (max-width:460px){.top .wrap{gap:6px;padding-inline:10px}.top .nav{gap:5px}.top .langs{padding:1px}.top .langs a{padding:6px 3px;font-size:11.5px}.top .nav .btn{padding:10px 8px;font-size:12px}.top .brand{font-size:14px}.top .brand img{width:52px;height:auto}}
 /* mots allemands longs */
 html[lang="de"] h1{font-size:clamp(32px,4.5vw,58px)}
+/* quatre langues : en-tête plus serré sur ordinateur */
+@media (min-width:821px){.top .nav{gap:11px}.top .nav>a:not(.btn){font-size:13px}.top .langs a{padding:7px 6px;font-size:12px}.top .nav .btn{padding:10px 14px}.top .brand{font-size:19px}}
