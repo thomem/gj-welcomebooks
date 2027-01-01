@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<title>Livret d’accueil</title>
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0C2A44;color:#FFF8EC;font:18px/1.5 system-ui,sans-serif;text-align:center}main{padding:28px;max-width:26em}h1{font:500 34px/1.15 Georgia,serif;margin:0 0 12px;color:#FFD98A}p{margin:0 0 10px}</style>
+</head>
+<body>
+<main id="m" role="status"><p>Ouverture du livret</p></main>
+<script>
+(async()=>{
+const say=(a,b,c)=>{document.getElementById('m').innerHTML='<h1>'+a+'</h1><p>'+b+'</p><p lang="en">'+c+'</p>'};
+const scan=()=>say('Livret d’accueil','Scannez le QR code du livret pour l’ouvrir.','Scan the QR code in the booklet to open it.');
+let k=location.hash.slice(1).split('.')[0];
+const ok=x=>/^[\w-]{22}$/.test(x||'');
+try{if(!ok(k))k=localStorage.getItem('livret-cle')}catch(e){}
+if(!ok(k))return scan();
+if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+let b;
+try{const r=await fetch('livret.bin');if(!r.ok)throw 0;b=new Uint8Array(await r.arrayBuffer())}catch(e){return say('Pas de connexion','Vérifiez votre réseau, puis rechargez la page.','Check your connection, then reload the page.')}
+let h;
+try{const raw=Uint8Array.from(atob(k.replace(/-/g,'+').replace(/_/g,'/')+'=='),c=>c.charCodeAt(0));
+const key=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']);
+h=new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:b.subarray(0,12)},key,b.subarray(12)))}catch(e){try{localStorage.removeItem('livret-cle')}catch(e){}return scan()}
+try{localStorage.setItem('livret-cle',k)}catch(e){}
+window.__k=k;
+document.open();document.write(h);document.close();
+})();
+</script>
+</body>
+</html>
