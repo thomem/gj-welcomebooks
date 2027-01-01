@@ -2,10 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://latelierdulivret.fr/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://latelierdulivret.fr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://latelierdulivret.fr/en/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://latelierdulivret.fr/it/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://latelierdulivret.fr/de/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://latelierdulivret.fr/en/"/>
     <image:image><image:loc>https://latelierdulivret.fr/img/livret-couverture.webp</image:loc></image:image>
     <image:image><image:loc>https://latelierdulivret.fr/img/livret-sommaire.webp</image:loc></image:image>
@@ -14,10 +15,11 @@
   </url>
   <url>
     <loc>https://latelierdulivret.fr/en/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://latelierdulivret.fr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://latelierdulivret.fr/en/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://latelierdulivret.fr/it/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://latelierdulivret.fr/de/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://latelierdulivret.fr/en/"/>
     <image:image><image:loc>https://latelierdulivret.fr/img/livret-couverture.webp</image:loc></image:image>
     <image:image><image:loc>https://latelierdulivret.fr/img/livret-sommaire.webp</image:loc></image:image>
@@ -26,10 +28,11 @@
   </url>
   <url>
     <loc>https://latelierdulivret.fr/it/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://latelierdulivret.fr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://latelierdulivret.fr/en/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://latelierdulivret.fr/it/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://latelierdulivret.fr/de/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://latelierdulivret.fr/en/"/>
     <image:image><image:loc>https://latelierdulivret.fr/img/livret-couverture.webp</image:loc></image:image>
     <image:image><image:loc>https://latelierdulivret.fr/img/livret-sommaire.webp</image:loc></image:image>
@@ -62,26 +65,29 @@
   </url>
   <url>
     <loc>https://latelierdulivret.fr/blog/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://latelierdulivret.fr/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://latelierdulivret.fr/en/blog/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://latelierdulivret.fr/it/blog/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://latelierdulivret.fr/de/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://latelierdulivret.fr/en/blog/"/>
   </url>
   <url>
     <loc>https://latelierdulivret.fr/en/blog/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://latelierdulivret.fr/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://latelierdulivret.fr/en/blog/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://latelierdulivret.fr/it/blog/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://latelierdulivret.fr/de/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://latelierdulivret.fr/en/blog/"/>
   </url>
   <url>
     <loc>https://latelierdulivret.fr/it/blog/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://latelierdulivret.fr/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://latelierdulivret.fr/en/blog/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://latelierdulivret.fr/it/blog/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://latelierdulivret.fr/de/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://latelierdulivret.fr/en/blog/"/>
   </url>
   <url>
@@ -162,22 +168,25 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://latelierdulivret.fr/blog/livret-d-accueil-imprime-ou-digital/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://latelierdulivret.fr/en/blog/printed-vs-digital-welcome-book/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://latelierdulivret.fr/it/blog/welcome-book-cartaceo-o-digitale/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://latelierdulivret.fr/de/blog/gaestemappe-gedruckt-oder-digital/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://latelierdulivret.fr/en/blog/printed-vs-digital-welcome-book/"/>
   </url>
   <url>
     <loc>https://latelierdulivret.fr/en/blog/printed-vs-digital-welcome-book/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://latelierdulivret.fr/blog/livret-d-accueil-imprime-ou-digital/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://latelierdulivret.fr/en/blog/printed-vs-digital-welcome-book/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://latelierdulivret.fr/it/blog/welcome-book-cartaceo-o-digitale/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://latelierdulivret.fr/de/blog/gaestemappe-gedruckt-oder-digital/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://latelierdulivret.fr/en/blog/printed-vs-digital-welcome-book/"/>
   </url>
   <url>
     <loc>https://latelierdulivret.fr/it/blog/welcome-book-cartaceo-o-digitale/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://latelierdulivret.fr/blog/livret-d-accueil-imprime-ou-digital/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://latelierdulivret.fr/en/blog/printed-vs-digital-welcome-book/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://latelierdulivret.fr/it/blog/welcome-book-cartaceo-o-digitale/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://latelierdulivret.fr/de/blog/gaestemappe-gedruckt-oder-digital/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://latelierdulivret.fr/en/blog/printed-vs-digital-welcome-book/"/>
   </url>
   <url>
@@ -387,5 +396,68 @@
   <url>
     <loc>https://latelierdulivret.fr/tester-livret-d-accueil/</loc>
     <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://latelierdulivret.fr/de/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://latelierdulivret.fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://latelierdulivret.fr/en/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://latelierdulivret.fr/it/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://latelierdulivret.fr/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://latelierdulivret.fr/en/"/>
+  </url>
+  <url>
+    <loc>https://latelierdulivret.fr/de/blog/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://latelierdulivret.fr/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://latelierdulivret.fr/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://latelierdulivret.fr/it/blog/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://latelierdulivret.fr/de/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://latelierdulivret.fr/en/blog/"/>
+  </url>
+  <url>
+    <loc>https://latelierdulivret.fr/de/blog/gaestemappe-gedruckt-oder-digital/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://latelierdulivret.fr/blog/livret-d-accueil-imprime-ou-digital/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://latelierdulivret.fr/en/blog/printed-vs-digital-welcome-book/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://latelierdulivret.fr/it/blog/welcome-book-cartaceo-o-digitale/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://latelierdulivret.fr/de/blog/gaestemappe-gedruckt-oder-digital/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://latelierdulivret.fr/en/blog/printed-vs-digital-welcome-book/"/>
+  </url>
+  <url>
+    <loc>https://latelierdulivret.fr/blog/livret-d-accueil-digital-utilisation/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://latelierdulivret.fr/blog/livret-d-accueil-digital-utilisation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://latelierdulivret.fr/en/blog/digital-welcome-book-how-to-use/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://latelierdulivret.fr/it/blog/welcome-book-digitale-come-usarlo/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://latelierdulivret.fr/de/blog/digitale-gaestemappe-ferienwohnung/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://latelierdulivret.fr/en/blog/digital-welcome-book-how-to-use/"/>
+  </url>
+  <url>
+    <loc>https://latelierdulivret.fr/en/blog/digital-welcome-book-how-to-use/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://latelierdulivret.fr/blog/livret-d-accueil-digital-utilisation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://latelierdulivret.fr/en/blog/digital-welcome-book-how-to-use/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://latelierdulivret.fr/it/blog/welcome-book-digitale-come-usarlo/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://latelierdulivret.fr/de/blog/digitale-gaestemappe-ferienwohnung/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://latelierdulivret.fr/en/blog/digital-welcome-book-how-to-use/"/>
+  </url>
+  <url>
+    <loc>https://latelierdulivret.fr/it/blog/welcome-book-digitale-come-usarlo/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://latelierdulivret.fr/blog/livret-d-accueil-digital-utilisation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://latelierdulivret.fr/en/blog/digital-welcome-book-how-to-use/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://latelierdulivret.fr/it/blog/welcome-book-digitale-come-usarlo/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://latelierdulivret.fr/de/blog/digitale-gaestemappe-ferienwohnung/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://latelierdulivret.fr/en/blog/digital-welcome-book-how-to-use/"/>
+  </url>
+  <url>
+    <loc>https://latelierdulivret.fr/de/blog/digitale-gaestemappe-ferienwohnung/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://latelierdulivret.fr/blog/livret-d-accueil-digital-utilisation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://latelierdulivret.fr/en/blog/digital-welcome-book-how-to-use/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://latelierdulivret.fr/it/blog/welcome-book-digitale-come-usarlo/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://latelierdulivret.fr/de/blog/digitale-gaestemappe-ferienwohnung/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://latelierdulivret.fr/en/blog/digital-welcome-book-how-to-use/"/>
   </url>
 </urlset>

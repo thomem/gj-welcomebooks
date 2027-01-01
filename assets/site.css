@@ -161,3 +161,14 @@ footer p a{margin-left:12px}
 .tbs{overflow:visible;background:none;border:0}.tbs table{min-width:0;display:block}.tbs thead{display:none}.tbs tbody,.tbs tr,.tbs td,.tbs tbody th{display:block;width:auto}
 .tbs tr{background:#fff;border-top:6px solid var(--terra);margin-bottom:16px}.tbs tbody th{font:400 20px/1.2 var(--display);color:var(--navy);padding:16px 16px 8px;border:0}.tbs td{padding:9px 16px;border-top:1px solid var(--line);border-bottom:0}
 .tbs td::before{display:block;font-weight:700;font-size:14px}.tbs td:nth-of-type(1)::before{content:"Modèle à remplir"}.tbs td:nth-of-type(2)::before{content:"Logiciel en ligne"}.tbs td:nth-of-type(3)::before{content:"Sur mesure, chez moi"}}
+
+/* bandeau affiché après un changement de langue automatique */
+.lgbar{position:fixed;left:16px;right:16px;bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:70;max-width:680px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;background:var(--navy-deep);color:var(--on-dark);border-radius:3px;padding:14px 18px;font-size:15px;line-height:1.4;box-shadow:0 10px 30px rgba(15,39,66,.3)}
+.lgbar p{flex:1 1 260px}
+.lgbar a{font-weight:700;color:var(--ochre);text-underline-offset:4px}
+.lgbar button{font:500 15px/1 var(--body);color:var(--on-dark);background:none;border:0;padding:8px 0;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+.prose .rep{background:#fff;border:1px solid var(--line);border-top:6px solid var(--terra);border-radius:3px;padding:18px 22px}
+@media (max-width:420px){.top .brand small{display:none}.langs a{padding:6px 4px}}
+@media (max-width:389px){.top .wrap{gap:6px;padding-inline:10px}.top .nav{gap:5px}.top .langs{padding:1px}.top .langs a{padding:6px 3px;font-size:11.5px}.top .nav .btn{padding:10px 8px;font-size:12px}.top .brand{font-size:14px}.top .brand img{width:52px;height:auto}}
+/* mots allemands longs */
+html[lang="de"] h1{font-size:clamp(32px,4.5vw,58px)}
